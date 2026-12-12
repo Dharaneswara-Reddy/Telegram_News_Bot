@@ -1,0 +1,2743 @@
+[
+{
+"id": "09ddc8648b46",
+"key": "arxiv:2612.11698",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.11698",
+"title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map predictor, repurposed from the editing diffusion transformer, predicts a sparse edit map in a single forward step, and a sparse editor, fine-tuned from the same model, denoises only the marked tokens and copies the rest from the input. Unedited tokens are thus kept exactly, and compute follows the…",
+"meta": {
+"upvotes": 26,
+"comments": 2,
+"authors": [
+"Chih-Hao Lin",
+"Jin Huang",
+"Haoxiang Li",
+"Shenlong Wang"
+],
+"github": "https://github.com/chih-hao-lin/revelio",
+"org": "University of Illinois at Urbana-Champaign"
+},
+"ai": {
+"summary": "Revelio introduces sparse edit maps that edit only the latent tokens that change, reducing drift and computational cost in image and video editing.",
+"why": "This technique can speed up and improve fidelity of local edits in generative models.",
+"category": "research",
+"importance": 3,
+"tags": [
+"revelio",
+"sparse-edit",
+"diffusion"
+]
+}
+},
+{
+"id": "10f73a7da378",
+"key": "arxiv:2612.13005",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.13005",
+"title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked…",
+"meta": {
+"upvotes": 47,
+"comments": 2,
+"authors": [
+"Minkyung Kwon",
+"Youngjin Shin",
+"Jooho Son",
+"Sangoh Kim",
+"Seungryong Kim",
+"Jin-Hwa Kim"
+],
+"github": "https://github.com/naver-ai/metro-mesh",
+"org": "NAVER AI Lab"
+},
+"ai": {
+"summary": "MetroMesh proposes a method to generate city‑scale 3D meshes from sparse aerial images by completing voxel occupancy in overlapping chunks, using a geometry‑anchored prior.",
+"why": "It enables developers to create large‑scale urban models without dense data collection, useful for simulations and mapping.",
+"category": "research",
+"importance": 3,
+"tags": [
+"city-mesh",
+"aerial-imagery",
+"voxel"
+]
+}
+},
+{
+"id": "141c9904e70f",
+"key": "https://huggingface.co/blog/recall-eval",
+"source": "huggingface_blog",
+"source_name": "Hugging Face",
+"src_category": "opensource",
+"weight": 4,
+"kind": "article",
+"url": "https://huggingface.co/blog/recall-eval",
+"title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:55Z",
+"excerpt": "",
+"meta": {},
+"ai": {
+"summary": "Recall‑eval is a new evaluation suite that tests whether an AI agent’s memory can retrieve correct answers from prior interactions.",
+"why": "It helps developers measure and improve long‑term memory retrieval in conversational agents.",
+"category": "research",
+"importance": 3,
+"tags": [
+"agent-memory",
+"evaluation"
+]
+}
+},
+{
+"id": "19021821c338",
+"key": "arxiv:2612.09310",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.09310",
+"title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we…",
+"meta": {
+"upvotes": 85,
+"comments": 2,
+"authors": [
+"Chengxiang Huang",
+"Haopeng Zhang",
+"Rui Dai",
+"Kaikui Liu",
+"Xiangxiang Chu",
+"Piotr Koniusz"
+],
+"github": "https://github.com/AMAP-ML/ECOS",
+"org": "AMAP-ML"
+},
+"ai": {
+"summary": "The ECOS paper introduces Exploration‑Calibrated On‑Policy Self‑Distillation, using reward extrapolation to create stronger token‑level supervision but notes instability across random seeds.",
+"why": "Developers of RL training pipelines can experiment with OPSD to improve sample efficiency while monitoring stability.",
+"category": "research",
+"importance": 3,
+"tags": [
+"ecos",
+"self-distillation",
+"rl"
+]
+}
+},
+{
+"id": "273a57b41adf",
+"key": "https://anthropic.com/research/multi-agent-governance",
+"source": "claude_blog",
+"source_name": "Claude",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://www.anthropic.com/research/multi-agent-governance",
+"title": "The political economy of multi-agent governance",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-11T01:31:17Z",
+"excerpt": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+"meta": {},
+"ai": {
+"summary": "A paper analyzes five classic collective‑action failures in multi‑agent AI systems, observes four in existing deployments, and evaluates mitigation strategies drawn from human governance literature.",
+"why": "Provides developers of multi‑agent platforms with concrete failure modes and potential safeguards.",
+"category": "research",
+"importance": 3,
+"tags": [
+"multi-agent",
+"governance",
+"collective-action"
+]
+}
+},
+{
+"id": "298c7af0c305",
+"key": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+"source": "apple_ml",
+"source_name": "Apple Machine Learning",
+"src_category": "research",
+"weight": 3,
+"kind": "article",
+"url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+"title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-10T07:36:14Z",
+"excerpt": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation of its prior trajectory. This position paper argues that existing approaches based on context windows and retrieval from external memory provide only partial approximations of this capability, leading to fragmented state and degraded long-horizon performance. We analyze continual learning as a…",
+"meta": {},
+"ai": {
+"summary": "A position paper argues that current agent architectures rely on limited context windows and external memory retrieval, and proposes a formal definition of persistent awareness as conditioning behavior on a structured, selective representation of past trajectories.",
+"why": "Highlights a research direction for building agents that retain long‑term context, which could improve developer‑focused AI assistants.",
+"category": "research",
+"importance": 3,
+"tags": [
+"agentic",
+"awareness",
+"memory",
+"paper"
+]
+}
+},
+{
+"id": "29f64e36b1d6",
+"key": "arxiv:2612.12225",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.12225",
+"title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices. DreamLite2 features a 0.39B-parameter hybrid DiT backbone that combines linear and full attention to balance computational efficiency and visual modeling capacity. A lightweight module further downsamples VAE latents to reduce per-step computation, yielding an overall spatial downsampling factor of 32times relative to the input image. For training, we first…",
+"meta": {
+"upvotes": 26,
+"comments": 2,
+"authors": [
+"Haoxiang Rao",
+"Kailai Feng",
+"Yuxiang Wei",
+"Bo Chen",
+"Yang Pan",
+"Wei Zhou"
+],
+"org": "ByteDance"
+},
+"ai": {
+"summary": "DreamLite2 is a 0.39B-parameter hybrid Diffusion Transformer designed for on-device image generation and editing on mobile devices, combining linear and full attention to balance efficiency and quality.",
+"why": "Offers a compact architecture for running high-quality image generation locally on mobile hardware without cloud dependency.",
+"category": "research",
+"importance": 3,
+"tags": [
+"image-generation",
+"on-device",
+"diffusion-transformer",
+"mobile"
+]
+}
+},
+{
+"id": "2ecadea8e71a",
+"key": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+"source": "claude_blog",
+"source_name": "Claude",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+"title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+"meta": {},
+"ai": {
+"summary": "Claude Enterprise added support for Microsoft Purview sensitivity labels (MIP), allowing the model to respect data classification policies.",
+"why": "Enterprises can now enforce compliance labels on Claude‑generated content, simplifying secure AI deployment.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"claude",
+"microsoft-purview",
+"compliance"
+]
+}
+},
+{
+"id": "3703f2584594",
+"key": "https://claude.com/resources/articles/async-tools",
+"source": "claude_blog",
+"source_name": "Claude",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://claude.com/resources/articles/async-tools",
+"title": "Keep agents working while they wait for tools",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "Keep agents working while they wait for tools",
+"meta": {},
+"ai": {
+"summary": "A new technique allows AI agents to keep working while waiting for external tools to finish, reducing idle time and improving throughput.",
+"why": "Developers can build more responsive agent workflows that don’t stall on slow tool calls.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"agents",
+"tooling",
+"workflow"
+]
+}
+},
+{
+"id": "4d4c09a4cc8b",
+"key": "arxiv:2612.12434",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.12434",
+"title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters…",
+"meta": {
+"upvotes": 21,
+"comments": 2,
+"authors": [
+"Jiahao Zhang",
+"Shiyu Jiang",
+"Xinyue Xu",
+"Jiayuan Ding",
+"Hao Wang",
+"Mohsen Guizani"
+],
+"github": "https://github.com/mbzuai-pai/RiboLoop",
+"org": "Mohamed Bin Zayed University of Artificial Intelligence"
+},
+"ai": {
+"summary": "RiboLoop is a parameter-efficient RNA foundation model that uses shared Transformer layers applied repeatedly to increase computational depth without adding parameters, improving interpretability across 31 non-coding RNA assays.",
+"why": "Offers a novel architectural approach for biological foundation models that prioritizes interpretability and efficiency, relevant for AI in science applications.",
+"category": "research",
+"importance": 2,
+"tags": [
+"bioinformatics",
+"rna",
+"foundation-models",
+"transformer"
+]
+}
+},
+{
+"id": "4d6746d8f16a",
+"key": "arxiv:2612.11880",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.11880",
+"title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T03:47:10Z",
+"excerpt": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent or a game engine, to directly recorded videos, with a target first frame and a text prompt as input to guide the appearance. This design conveys the world state to the model through the reference video and thereby decouples its interaction-induced evolution from visual rendering: the upstream code or engine maintains the game logic and world state explicitly and precisely…",
+"meta": {
+"upvotes": 31,
+"comments": 2,
+"authors": [
+"Zehuan Huang",
+"Tian-Xing Xu",
+"Chunli Peng",
+"Cheng Zhang",
+"Zeyi Zheng",
+"Yifei Song"
+],
+"github": "https://github.com/VAST-AI-Research/EdenLive",
+"org": "VAST-AI-Research"
+},
+"ai": {
+"summary": "EdenLive is a real‑time generative video renderer that takes a reference video (or proxy) and a text prompt to produce enhanced, stylized video frames on the fly.",
+"why": "Enables interactive applications such as game prototyping or live video editing with AI‑driven visual style transfer.",
+"category": "research",
+"importance": 3,
+"tags": [
+"edenlive",
+"generative-video",
+"real-time",
+"visual-reference"
+]
+}
+},
+{
+"id": "5075a67bba19",
+"key": "arxiv:2612.12838",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.12838",
+"title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to…",
+"meta": {
+"upvotes": 80,
+"comments": 3,
+"authors": [
+"Xinyu Ye",
+"Kaiwen Xiong",
+"Haoqin Tu",
+"Siwei Han",
+"Haonian Ji",
+"Junlin Chen"
+],
+"github": "https://github.com/aiming-lab/RSI-Exam",
+"org": "University of North Carolina at Chapel Hill"
+},
+"ai": {
+"summary": "RSI-Exam 1.0 introduces a benchmark that measures whether LLM agents can recursively self‑improve their code and experiments, rather than just complete a task.",
+"why": "It provides a concrete way to evaluate agent‑driven research loops, helping developers gauge true improvement capabilities.",
+"category": "research",
+"importance": 3,
+"tags": [
+"llm",
+"agents",
+"benchmark"
+]
+}
+},
+{
+"id": "5c6850d0b58a",
+"key": "arxiv:2612.11717",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.11717",
+"title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T03:47:10Z",
+"excerpt": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly…",
+"meta": {
+"upvotes": 7,
+"comments": 1,
+"authors": [
+"Yujie Guo",
+"Lingteng Qiu",
+"Yihui Yang",
+"Yudong Jin",
+"Rui Peng",
+"Zilong Dong"
+],
+"github": "https://github.com/aigc3d/PointSplatV2",
+"org": "zju3dv"
+},
+"ai": {
+"summary": "PointSplatV2 introduces a query-based feed-forward method for 4D Gaussian reconstruction that consolidates multi-view and temporal observations into a shared continuous representation, enabling stable rendering from free viewpoints for real-time spatial computing.",
+"why": "Offers a technical approach for developers building immersive or AR/VR applications that require dynamic, high-fidelity scene reconstruction.",
+"category": "research",
+"importance": 2,
+"tags": [
+"3d-reconstruction",
+"gaussian-splatting",
+"computer-vision"
+]
+}
+},
+{
+"id": "7362fe6de306",
+"key": "arxiv:2612.13700",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.13700",
+"title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we…",
+"meta": {
+"upvotes": 42,
+"comments": 2,
+"authors": [
+"Mengting Chen",
+"Zuan Gao",
+"Taihang Hu",
+"Yefeng Shen",
+"Xingjian Wang",
+"Zhao Wang"
+],
+"github": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+"org": "alibaba"
+},
+"ai": {
+"summary": "WearAct is a streaming virtual‑try‑on system that generates high‑fidelity garment renderings and models interactive actions like jacket opening using a triplet training pipeline of source video, garment image, and target video.",
+"why": "Enables developers to build real‑time, interactive clothing try‑on experiences for e‑commerce platforms.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"wearact",
+"virtual-try-on",
+"streaming"
+]
+}
+},
+{
+"id": "75aa1258accf",
+"key": "arxiv:2612.13496",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.13496",
+"title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-11T18:06:27Z",
+"excerpt": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be unreliable where the reconstruction is inaccurate. Our key insight is that even there, the Gaussians tell us where to look in the input views: along each target ray, their compositing weights define a distribution over candidate depths that carries more information than any single depth. Building on…",
+"meta": {
+"upvotes": 22,
+"comments": 2,
+"authors": [
+"Aaron Olender",
+"Roni Itkin",
+"Ishay Be'ery",
+"Ianir Ideses",
+"Sagie Benaim",
+"Eli Alshan"
+],
+"github": "https://github.com/bf2harven/Sample-and-Fuse",
+"org": "Amazon Science"
+},
+"ai": {
+"summary": "Sample&Fuse enhances feed‑forward 3D Gaussian Splatting renders by incorporating per‑ray depth distributions, improving fine‑detail fidelity without relying on generative priors.",
+"why": "Can be integrated into 3D rendering pipelines to produce higher‑quality novel‑view images from limited input views.",
+"category": "research",
+"importance": 3,
+"tags": [
+"3dgs",
+"rendering",
+"depth"
+]
+}
+},
+{
+"id": "93ce6c4bce61",
+"key": "arxiv:2612.11712",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.11712",
+"title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T03:47:10Z",
+"excerpt": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose…",
+"meta": {
+"upvotes": 55,
+"comments": 2,
+"authors": [
+"Zehan Zheng",
+"Wei Cao",
+"Chenlong Wang",
+"Xingrui Wang",
+"Esther Xu Fei",
+"Jianwen Xie"
+],
+"github": "https://github.com/dyfcalid/code-any-shape",
+"org": "Johns Hopkins University"
+},
+"ai": {
+"summary": "The paper \"Code Any Shape\" introduces a feedforward model that generates parametric 3D program code from a single image, avoiding costly render‑and‑compare loops.",
+"why": "Developers can create editable 3D assets directly from images with lower inference cost, enabling faster prototyping.",
+"category": "research",
+"importance": 3,
+"tags": [
+"3d",
+"program-generation",
+"image-to-code",
+"llm"
+]
+}
+},
+{
+"id": "9420bd1e2c06",
+"key": "arxiv:2612.09708",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.09708",
+"title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T03:47:10Z",
+"excerpt": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on…",
+"meta": {
+"upvotes": 66,
+"comments": 9,
+"authors": [
+"ZGCM Team",
+"Haoxiang Guan",
+"Jiyan He",
+"Yifei Shen",
+"Xiaoqing Zhang",
+"Shuai Chen"
+],
+"github": "https://github.com/zgcagi/ZGCM-1.5",
+"org": "ZGCAGI"
+},
+"ai": {
+"summary": "ZGCM-1.5-27B is an open‑source 27‑billion‑parameter model built on Qwen3.8‑27B, fine‑tuned via a bench‑maxxing loop that creates new tasks from model failures across software engineering, terminal use, and scientific workflows.",
+"why": "Provides a publicly available, high‑capacity model for evaluating and improving task‑specific performance without proprietary data.",
+"category": "opensource",
+"importance": 4,
+"tags": [
+"zgcm",
+"qwen",
+"benchmaxxing",
+"open-model"
+]
+}
+},
+{
+"id": "9efa0746be51",
+"key": "arxiv:2612.10395",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.10395",
+"title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-11T18:06:27Z",
+"excerpt": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs. Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores. Where scores were comparable, the leading framework…",
+"meta": {
+"upvotes": 24,
+"comments": 3,
+"authors": [
+"Jianbiao He",
+"Dawei Wang",
+"Ruofeng Yang",
+"Haoyuan Hu",
+"Mengru Wang",
+"Haifeng Bai"
+],
+"github": "https://github.com/agentos-openlab/researchclaweval-arena",
+"org": "Southern university of science and technology"
+},
+"ai": {
+"summary": "AutoResearch Arena introduces an evidence‑linked benchmark for auto‑research agents, featuring four from‑scratch tasks and a PPO starter, preserving each framework’s native workflow and reporting final‑artifact scores and process assessments.",
+"why": "Offers a standardized way to evaluate and compare research agents, useful for developers building or testing such systems.",
+"category": "research",
+"importance": 4,
+"tags": [
+"autoresearch",
+"benchmark",
+"agents"
+]
+}
+},
+{
+"id": "a39a2a780398",
+"key": "https://anthropic.com/research/multi-agent-governance",
+"source": "anthropic_research",
+"source_name": "Anthropic Research",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://www.anthropic.com/research/multi-agent-governance",
+"title": "The political economy of multi-agent governance",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-10T07:36:14Z",
+"excerpt": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+"meta": {},
+"ai": {
+"summary": "Anthropic released a paper examining how political economy concepts apply to governance of large multi‑agent AI systems.",
+"why": "Provides theoretical guidance for designing governance structures in complex AI agent ecosystems.",
+"category": "research",
+"importance": 2,
+"tags": [
+"multi-agent",
+"governance",
+"political-economy"
+]
+}
+},
+{
+"id": "be0a37f64a8c",
+"key": "arxiv:2612.12517",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.12517",
+"title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can…",
+"meta": {
+"upvotes": 48,
+"comments": 4,
+"authors": [
+"Jie Jin",
+"Ziyin Ma",
+"Min Yin",
+"Jinyu Chen",
+"Haigang Song",
+"Zhaoyi Zhang"
+],
+"github": "https://github.com/adventists-ai/sophon-realtime",
+"org": "Adventists.ai"
+},
+"ai": {
+"summary": "The paper presents Sophon‑Realtime v2, a 27B full‑duplex voice‑language model that detects when a user finishes speaking, then privately reasons before responding, enabling low‑latency yet thoughtful replies.",
+"why": "It demonstrates a practical architecture for real‑time voice assistants that need both speed and deep reasoning.",
+"category": "research",
+"importance": 4,
+"tags": [
+"voice-assistant",
+"full-duplex",
+"sophon-realtime"
+]
+}
+},
+{
+"id": "c1a6b9f61758",
+"key": "arxiv:2612.09674",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.09674",
+"title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding emphasizes high-level semantics, whereas generation requires fine-grained spatial detail. In our gradient analysis, the two tasks show little conflict in their optimization directions, as their gradients remain nearly orthogonal. The conflict lies instead in their competing demands on the shared network: the two tasks prefer different depths and compete for the same feed-forward capacity. Based on…",
+"meta": {
+"upvotes": 31,
+"comments": 2,
+"authors": [
+"Yatai Ji",
+"Shanlin Sun",
+"Tian Xie",
+"Shoufa Chen",
+"Tan Wang",
+"Dake Chen"
+],
+"github": "https://github.com/facebookresearch/fuxi",
+"org": "Meta"
+},
+"ai": {
+"summary": "Fuxi introduces Conflict‑Aware Tri‑Level Coordination, a method that balances high‑level semantic understanding and fine‑grained spatial detail in unified multimodal models.",
+"why": "The approach could improve multimodal model efficiency and accuracy for developers building vision‑language systems.",
+"category": "research",
+"importance": 3,
+"tags": [
+"fuxi",
+"multimodal",
+"coordination"
+]
+}
+},
+{
+"id": "c6b11c5636db",
+"key": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
+"source": "artificial_analysis",
+"source_name": "Artificial Analysis",
+"src_category": "analysis",
+"weight": 4,
+"kind": "article",
+"url": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
+"title": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-10T07:36:16Z",
+"excerpt": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters",
+"meta": {},
+"ai": {
+"summary": "Nanbeige4.3-3B, a 3B‑parameter open‑weight model, achieves the highest performance among models under 20B parameters on standard benchmarks.",
+"why": "It offers a high‑quality, lightweight alternative for developers needing strong performance without large compute budgets.",
+"category": "opensource",
+"importance": 3,
+"tags": [
+"nanbeige",
+"openweights",
+"model"
+]
+}
+},
+{
+"id": "c88d2cbd33be",
+"key": "https://claude.com/resources/articles/explore-artifacts",
+"source": "claude_blog",
+"source_name": "Claude",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://claude.com/resources/articles/explore-artifacts",
+"title": "Find and build on artifacts your coworkers share",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+"meta": {},
+"ai": {
+"summary": "Claude introduced an Explore page that lets teams find shared artifacts and a public page for idea sharing.",
+"why": "Facilitates collaboration and knowledge reuse among developers using Claude.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"claude",
+"explore",
+"collaboration"
+]
+}
+},
+{
+"id": "d9c02cf9c688",
+"key": "arxiv:2612.13675",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.13675",
+"title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories…",
+"meta": {
+"upvotes": 17,
+"comments": 1,
+"authors": [
+"Yaoyin Zhang",
+"Chongjun Tu",
+"Zhibo Wang",
+"Wei Cheng",
+"Shuang Li",
+"Difan Zou"
+],
+"github": "https://github.com/zyy182/OSCP",
+"org": "Fudan University"
+},
+"ai": {
+"summary": "OSCP proposes an auxiliary prediction task that orders state changes to provide richer supervision for reinforcement learning agents using foundation models.",
+"why": "It offers a more efficient way to learn from limited environment interactions.",
+"category": "research",
+"importance": 3,
+"tags": [
+"oscp",
+"reinforcement-learning",
+"agents"
+]
+}
+},
+{
+"id": "df5501108e14",
+"key": "arxiv:2612.00568",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.00568",
+"title": "Quantization Everywhere with Rotated Fourier Surrogate",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T03:47:10Z",
+"excerpt": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous…",
+"meta": {
+"upvotes": 38,
+"comments": 3,
+"authors": [
+"Tianyi Chen",
+"Sihan Chen",
+"Xiaoyi Qu",
+"Dan Zhao",
+"Ruomei Yan",
+"Can Goksen"
+],
+"org": "Meta"
+},
+"ai": {
+"summary": "The paper proposes Rotated Fourier Surrogate (RFS), a unified framework for neural network quantization that replaces the Straight-Through Estimator to better preserve the structure of the quantization operator during backpropagation.",
+"why": "Could improve the quality of quantized models for developers optimizing inference speed and memory footprint.",
+"category": "research",
+"importance": 2,
+"tags": [
+"quantization",
+"efficiency",
+"neural-networks"
+]
+}
+},
+{
+"id": "e62e42ba18dd",
+"key": "arxiv:2612.11567",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.11567",
+"title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously…",
+"meta": {
+"upvotes": 37,
+"comments": 2,
+"authors": [
+"Xingyu Yi",
+"Chen Zhao",
+"Yunshen Zhou",
+"Xin Guo"
+],
+"github": "https://github.com/INTOSYN/aritheia",
+"org": "INTOSYN AI Labs"
+},
+"ai": {
+"summary": "Armil proposes a verifiable recursive self‑improvement system where a language model optimizes its own execution stack while ensuring numerical correctness through verification.",
+"why": "Offers a framework for safely automating performance upgrades in AI infrastructure without hidden errors.",
+"category": "research",
+"importance": 4,
+"tags": [
+"armil",
+"recursive-self-improvement",
+"verification"
+]
+}
+},
+{
+"id": "fd9fba1cce1a",
+"key": "arxiv:2612.09718",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.09718",
+"title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified…",
+"meta": {
+"upvotes": 26,
+"comments": 3,
+"authors": [
+"Ruowen Zhao",
+"Rongxu Cui",
+"Jingrui Pang",
+"Zuyan Liu",
+"Jiangfeng Liu",
+"Jiahui Tian"
+],
+"github": "https://github.com/zhaorw02/DexWAM"
+},
+"ai": {
+"summary": "The paper introduces DexWAM, a pipeline that converts egocentric human video data into high-quality dexterous robot manipulation demonstrations via filtering and retargeting.",
+"why": "Provides a scalable way to train generalist robot policies without costly real‑robot data collection.",
+"category": "research",
+"importance": 4,
+"tags": [
+"dexwam",
+"robotics",
+"manipulation"
+]
+}
+},
+{
+"id": "fe027267d43a",
+"key": "arxiv:2612.11322",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.11322",
+"title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+"published": "2026-12-09T00:00:00Z",
+"fetched": "2026-12-11T01:31:17Z",
+"excerpt": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output distributions. From a statistical manifold perspective, a teacher is unreachable when its output distributions lie off the student's manifold, which is the set of distributions the student architecture can represent. The same-architecture RL teacher is reachable by construction, and larger same-family teachers are harder to fit. Distilled from its own RL model, Qwen3-1.7B reaches a final top-16 overlap ratio of 0.9816 and a KL divergence of 0.0016. With Qwen3-4B-RL and…",
+"meta": {
+"upvotes": 22,
+"comments": 5,
+"authors": [
+"Mohan Jing",
+"Yue Yang",
+"Kaili Zhang",
+"Bo Tang",
+"Tao Liu",
+"Weiqing Li"
+],
+"github": "https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable",
+"org": "ZTE Coropration"
+},
+"ai": {
+"summary": "The paper “Not All Teachers Are Reachable” shows that on‑policy distillation can fail when a student’s model class cannot represent the teacher’s output distribution, using a statistical‑manifold analysis.",
+"why": "Understanding reachability helps developers design student architectures that can reliably inherit RL teacher capabilities.",
+"category": "research",
+"importance": 3,
+"tags": [
+"distillation",
+"reinforcement-learning",
+"statistical-manifold"
+]
+}
+},
+{
+"id": "ff4e253eb3b9",
+"key": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+"title": "AI made me quit my developer career",
+"published": "2026-12-09T00:33:18Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "",
+"meta": {
+"points": 114,
+"comments": 127,
+"hn_url": "https://news.ycombinator.com/item?id=50816789"
+},
+"ai": {
+"summary": "A Hacker News post titled “AI made me quit my developer career” shares a personal account of leaving software development due to AI‑related pressures.",
+"why": "",
+"category": "other",
+"importance": 1,
+"tags": [
+"ai",
+"career"
+]
+}
+},
+{
+"id": "43eac3a36e70",
+"key": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+"source": "gh_codex",
+"source_name": "OpenAI Codex CLI releases",
+"src_category": "opensource",
+"weight": 2,
+"kind": "release",
+"url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+"title": "codex 0.175.0",
+"published": "2026-12-09T01:56:07Z",
+"fetched": "2026-12-09T03:47:14Z",
+"excerpt": "New Features\nRun Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 )\n/diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 )\nSet tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals. ( #65216 )\nConfigure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. ( #65112 , #65176 )\nView rate limits reported by custom model providers in /status . ( #65091 )\nAgent Plugins can now declare hooks in plugin.json using the existing hook approval flow. (…",
+"meta": {},
+"ai": {
+"summary": "Codex CLI 0.175.0 adds cloud task execution, thread resumption, JSON streaming, enhanced diff views, conversation width limits, and Unicode shortcut configuration.",
+"why": "Developers using Codex can now run cloud tasks directly from scripts and manage worktrees more efficiently.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"codex",
+"cli",
+"cloud"
+]
+}
+},
+{
+"id": "4257fcf7bb6b",
+"key": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+"source": "lobsters_ai",
+"source_name": "Lobsters",
+"src_category": "community",
+"weight": 2,
+"kind": "article",
+"url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+"title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+"published": "2026-12-09T03:39:36Z",
+"fetched": "2026-12-09T03:47:13Z",
+"excerpt": "Comments",
+"meta": {},
+"ai": {
+"summary": "An article argues that restricting LLM usage for cryptography research harms progress, citing the negative impact of such limits.",
+"why": "It highlights a policy debate that could affect how developers access LLMs for security research.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"llm",
+"cryptography",
+"policy"
+]
+}
+},
+{
+"id": "643864b4b0f8",
+"key": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+"source": "simon_willison",
+"source_name": "Simon Willison",
+"src_category": "analysis",
+"weight": 4,
+"kind": "article",
+"url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+"title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+"published": "2026-12-09T04:01:29Z",
+"fetched": "2026-12-09T17:53:55Z",
+"excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st .\nHere's what I see when I'm signed in:\nI've shared a copy of the NYC squirrel census , compiled into a SQLite database…",
+"meta": {},
+"ai": {
+"summary": "dbshare.town lets users publish SQLite database files on Bluesky’s AT Protocol, storing them on personal data servers and supporting both public and private sharing.",
+"why": "Developers can use the platform to distribute lightweight data bundles directly through a decentralized social network.",
+"category": "opensource",
+"importance": 2,
+"tags": [
+"sqlite",
+"bluesky",
+"at-protocol"
+]
+}
+},
+{
+"id": "1da4408001e5",
+"key": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+"source": "openai_news",
+"source_name": "OpenAI",
+"src_category": "labs",
+"weight": 5,
+"kind": "article",
+"url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+"title": "How much water and electricity does AI use?",
+"published": "2026-12-09T09:00:00Z",
+"fetched": "2026-12-10T07:36:16Z",
+"excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+"meta": {},
+"ai": {
+"summary": "A recent study quantified the energy, water consumption, and emissions associated with processing queries on ChatGPT and Codex, providing detailed methodology and limits of the estimates.",
+"why": "Developers can use the data to assess and reduce the environmental impact of AI services they build.",
+"category": "research",
+"importance": 3,
+"tags": [
+"energy",
+"ai",
+"environment"
+]
+}
+},
+{
+"id": "6ff5d301eeab",
+"key": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+"title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+"published": "2026-12-09T09:49:28Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market.\nThe article Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "SACR found that unclear ownership and superficial security checks leave companies weeks behind AI‑driven attackers, exposing vulnerabilities.",
+"why": "Emphasizes the need for clearer ownership and robust security practices in AI development.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"sacr",
+"ai-security",
+"vulnerability"
+]
+}
+},
+{
+"id": "509611d5a5a7",
+"key": "https://wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+"title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+"published": "2026-12-09T11:45:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
+"meta": {},
+"ai": {
+"summary": "A deliberately rude chatbot was designed to prevent users from contacting former partners, aiming to help users move on by interrupting such attempts.",
+"why": "Shows a novel application of conversational agents for personal behavior modification.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"chatbot",
+"behavior",
+"personal"
+]
+}
+},
+{
+"id": "52e9ec0ffdb0",
+"key": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+"title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+"published": "2026-12-09T12:00:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+"meta": {},
+"ai": {
+"summary": "Reflection Robotics closed a $12 million seed round to train a deep‑learning model for one‑shot electronics manufacturing tasks.",
+"why": "Highlights a new approach to rapid task learning in robotics, useful for developers in automation.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"reflection-robotics",
+"electronics-manufacturing",
+"seed"
+]
+}
+},
+{
+"id": "6bdeb0a3fe6e",
+"key": "https://theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+"title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+"published": "2026-12-09T12:00:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
+"meta": {},
+"ai": {
+"summary": "NY Governor Kathy Hochul announced 516 proposed regulatory reforms across state agencies, claiming AI helped identify and implement them.",
+"why": "Shows how AI can accelerate policy changes, relevant for developers building compliance tools.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"ny",
+"ai-regulation",
+"hochul"
+]
+}
+},
+{
+"id": "b3cc7cd9dff0",
+"key": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+"source": "latent_space",
+"source_name": "Latent Space",
+"src_category": "analysis",
+"weight": 4,
+"kind": "article",
+"url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+"title": "[AINews] Nano Banana 3: Editability is All You Need",
+"published": "2026-12-09T12:07:44Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+"meta": {},
+"ai": {
+"summary": "Google released Nano Banana 3, its latest image generation model, claiming higher editability and performance that approaches Photoshop‑level editing.",
+"why": "Developers can leverage its improved editability for integrated image‑editing features without needing separate raster tools.",
+"category": "models",
+"importance": 3,
+"tags": [
+"google",
+"nano-banana-3",
+"image-generation"
+]
+}
+},
+{
+"id": "9cd4d1d40746",
+"key": "https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+"title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+"published": "2026-12-09T13:00:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+"meta": {},
+"ai": {
+"summary": "Security firm Dragos identified Turntag, a simple malware used by Iran to disrupt over a hundred U.S. water utilities; the malware was likely AI‑coded.",
+"why": "Highlights the growing use of AI in cyber attacks and the need for better defensive tooling.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"cybersecurity",
+"iran",
+"turntag"
+]
+}
+},
+{
+"id": "4f1d7c6a8d67",
+"key": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+"title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+"published": "2026-12-09T14:00:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+"meta": {},
+"ai": {
+"summary": "Amazon released the Bee Eclipse, an always‑on AI device that records conversations for four days, raising privacy concerns.",
+"why": "Developers should evaluate privacy implications when integrating always‑on audio capture in products.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"amazon",
+"bee-eclipse",
+"privacy"
+]
+}
+},
+{
+"id": "f92ab619e974",
+"key": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+"source": "ieee_spectrum_ai",
+"source_name": "IEEE Spectrum",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+"title": "New Data Center Demos an Energy-Saving Mode",
+"published": "2026-12-09T14:00:01Z",
+"fetched": "2026-12-09T17:53:58Z",
+"excerpt": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid.\nWhen it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads.\nThe strategy represents an about-face from every other AI data center in the world. These facilities exist to generate as many AI tokens per second as possible using however much electricity it takes to…",
+"meta": {},
+"ai": {
+"summary": "A 96‑MW data center slated to open in early 2027 will automatically reduce its electricity use when the grid is strained by slowing, pausing, and delaying compute workloads instead of switching to backup power.",
+"why": "Demonstrates a new approach to grid‑responsive data center operation that could reduce peak demand.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"data-center",
+"energy",
+"grid"
+]
+}
+},
+{
+"id": "7b7226b778d3",
+"key": "https://technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+"source": "mit_tech_review_ai",
+"source_name": "MIT Technology Review",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+"title": "Fraud prevention as a catalyst for growth",
+"published": "2026-12-09T14:22:13Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+"meta": {},
+"ai": {
+"summary": "Fundwell added digital and financial tools beyond lending, but struggled to scale because new applicants had to upload documents, causing many to abandon the process.",
+"why": "Improving onboarding could increase user acquisition and retention for fintech platforms.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"fundwell",
+"fintech",
+"onboarding"
+]
+}
+},
+{
+"id": "45fd3d7b2eb6",
+"key": "https://news.ycombinator.com/item?id=50822944",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://news.ycombinator.com/item?id=50822944",
+"title": "Why are we taking AI executives seriously?",
+"published": "2026-12-09T14:23:33Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "",
+"meta": {
+"points": 841,
+"comments": 779,
+"hn_url": "https://news.ycombinator.com/item?id=50822944"
+},
+"ai": {
+"summary": "A discussion on Hacker News questions why AI executives are being taken seriously despite limited technical expertise.",
+"why": "\"\"",
+"category": "industry",
+"importance": 2,
+"tags": [
+"ai",
+"executives",
+"leadership"
+]
+}
+},
+{
+"id": "2e7658c1c424",
+"key": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+"title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+"published": "2026-12-09T14:30:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Google has launched its own breed of cute little AI helpers.",
+"meta": {},
+"ai": {
+"summary": "Google launched 'Gemini Minis,' customizable AI assistants designed to help users with specific work tasks, described as cute little helpers similar to Dots and Muse.",
+"why": "Introduces a new layer of personalization for AI agents within the Google ecosystem, potentially allowing developers to build niche-specific assistants.",
+"category": "models",
+"importance": 3,
+"tags": [
+"google",
+"gemini",
+"agents",
+"productivity"
+]
+}
+},
+{
+"id": "8c6d1a4c3858",
+"key": "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+"title": "Google is rolling out its Gemini AI agent for work",
+"published": "2026-12-09T14:30:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
+"meta": {},
+"ai": {
+"summary": "Google began a global rollout of the Gemini AI agent for work, enabling task automation in Google Workspace and integrations like Slack, and allowing users to create specialized \"Minis\" agents for individuals or teams.",
+"why": "Offers developers a platform to embed AI assistants directly into productivity tools and customize them per team needs.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"google",
+"gemini",
+"workspace",
+"minis"
+]
+}
+},
+{
+"id": "79d69984acb6",
+"key": "https://reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+"title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+"published": "2026-12-09T14:33:33Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "",
+"meta": {
+"points": 117,
+"comments": 176,
+"hn_url": "https://news.ycombinator.com/item?id=50823054"
+},
+"ai": {
+"summary": "A Reuters/Ipsos poll finds that American respondents have a negative view of Nvidia CEO Jensen Huang and express skepticism toward AI technologies.",
+"why": "Shows potential public backlash that could affect Nvidia’s market perception and policy scrutiny.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"nvidia",
+"public-opinion",
+"ai"
+]
+}
+},
+{
+"id": "3036e5373c46",
+"key": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+"source": "mit_tech_review_ai",
+"source_name": "MIT Technology Review",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+"title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+"published": "2026-12-09T14:54:05Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+"meta": {},
+"ai": {
+"summary": "MIT Technology Review analyzed the 'AI 2027' report by the AI Futures Project, which predicted a specific timeline for AI development leading to potential existential risks by 2030, to assess if current progress aligns with those forecasts.",
+"why": "Provides a data-driven check on popular AI doom narratives, useful for calibrating long-term risk assessments.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"ai-safety",
+"forecasting",
+"ai-futures-project",
+"risk"
+]
+}
+},
+{
+"id": "4cb58b493a24",
+"key": "https://weightspacelabs.ai/theta",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://weightspacelabs.ai/theta/",
+"title": "Theta – A foundation model trained on neural network weights directly",
+"published": "2026-12-09T14:59:58Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "",
+"meta": {
+"points": 596,
+"comments": 197,
+"hn_url": "https://news.ycombinator.com/item?id=50823377"
+},
+"ai": {
+"summary": "Theta is presented as the first foundation model built directly from neural network primitives rather than pre‑trained language data.",
+"why": "If true, it could inspire new model architectures that start from low‑level network structures.",
+"category": "research",
+"importance": 3,
+"tags": [
+"theta",
+"foundation-model",
+"neural-networks"
+]
+}
+},
+{
+"id": "6cdc6252819b",
+"key": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+"title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+"published": "2026-12-09T15:25:26Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+"meta": {},
+"ai": {
+"summary": "AgentPhone, a YC-backed startup, raised $4.5M to provide AI agents with their own phone numbers, enabling them to sign up for services and communicate across multiple messaging platforms.",
+"why": "Addresses a key infrastructure gap for autonomous agents that need to interact with voice and SMS-based services.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"ai-agents",
+"telephony",
+"funding",
+"communication"
+]
+}
+},
+{
+"id": "56be58c6abb7",
+"key": "https://qwen.ai/blog?id=qwen-svg",
+"source": "qwen_blog",
+"source_name": "Qwen",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://qwen.ai/blog?id=qwen-svg",
+"title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+"published": "2026-12-09T16:00:00Z",
+"fetched": "2026-12-11T01:31:17Z",
+"excerpt": "A central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret.",
+"meta": {},
+"ai": {
+"summary": "Qwen released Qwen‑SVG, a multimodal model that generates vision, language, and audio content from a unified pure‑code representation, aiming to improve semantic alignment across modalities.",
+"why": "Provides a new tool for developers building multimodal applications that require coherent cross‑modal generation.",
+"category": "research",
+"importance": 3,
+"tags": [
+"qwen",
+"svg",
+"multimodal"
+]
+}
+},
+{
+"id": "cf8b5b341df7",
+"key": "https://openai.com/index/mazda-openai-automotive-design-astra",
+"source": "openai_news",
+"source_name": "OpenAI",
+"src_category": "labs",
+"weight": 5,
+"kind": "article",
+"url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+"title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+"published": "2026-12-09T16:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+"meta": {},
+"ai": {
+"summary": "Mazda and OpenAI are testing AI agents called Astra in vehicle design simulations to evaluate crash components, improve aerodynamics, and guide future research.",
+"why": "Developers can leverage similar agent‑based simulation pipelines for rapid prototyping of physical systems.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"openai",
+"mazda",
+"astra",
+"simulation"
+]
+}
+},
+{
+"id": "493d9ccd55cf",
+"key": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+"title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+"published": "2026-12-09T16:30:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+"meta": {},
+"ai": {
+"summary": "Chamath Palihapitiya and Anita Verma-Lallian are investing hundreds of millions of dollars in Arizona to establish it as a major AI data center hub, citing power availability and less community opposition compared to other regions.",
+"why": "Highlights the geographic shift in AI infrastructure investment driven by energy constraints and regulatory friction.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"data-centers",
+"infrastructure",
+"arizona",
+"investment"
+]
+}
+},
+{
+"id": "21af714062c9",
+"key": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+"source": "ieee_spectrum_ai",
+"source_name": "IEEE Spectrum",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+"title": "AI Feature Films Test the Limits of Model Consistency",
+"published": "2026-12-09T16:33:29Z",
+"fetched": "2026-12-11T01:31:20Z",
+"excerpt": "ByteDance’s video AI model could conjure a 1960s Liverpool street. It could not do a Scouse accent.\nSo Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself. She isn’t from Liverpool, but she grew up around a Scouser and has the accent down well enough that real Scousers have told her she nailed it, she says. She recorded each line, then used ElevenLabs software to turn her performances into a different voice for each character, and cut the dialogue together scene by scene.\nThe audio drove everything else. She fed it to ByteDance’s Seedance 2.0 video model in 15-second chunks, the most the model could handle, along with an opening image for…",
+"meta": {},
+"ai": {
+"summary": "ByteDance’s video AI model could generate a 1960s Liverpool street scene but failed to produce a Scouse accent, prompting actress Jenny Krakovsky to perform all roles herself and use ElevenLabs to voice‑swap each character.",
+"why": "Demonstrates current limits of AI voice generation for regional accents, relevant for developers building realistic audio in media.",
+"category": "research",
+"importance": 3,
+"tags": [
+"bytedance",
+"voicegeneration",
+"scouse",
+"ai-film"
+]
+}
+},
+{
+"id": "0578d98b2e71",
+"key": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+"title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+"published": "2026-12-09T17:00:00Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+"meta": {},
+"ai": {
+"summary": "Hercules, founded by the former CEO of Fig, raised $41M from General Catalyst and a16z to build AI tools that generate custom business applications to replace off-the-shelf software.",
+"why": "Signals a growing market for 'vibe coding' tools aimed at non-technical business users rather than professional developers.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"hercules",
+"funding",
+"vibe-coding",
+"enterprise"
+]
+}
+},
+{
+"id": "4373629aaa6f",
+"key": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+"source": "google_ai_blog",
+"source_name": "Google AI",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+"title": "We’re co-designing an AI research assistant for policymakers.",
+"published": "2026-12-09T17:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+"meta": {},
+"ai": {
+"summary": "Google is co‑designing Policy Compass, an AI research assistant to help South African policymakers test draft policies.",
+"why": "Shows a concrete use‑case for AI‑assisted policy analysis that could be adapted for other regulatory domains.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"google",
+"policy-compass",
+"policymakers"
+]
+}
+},
+{
+"id": "a14f06f4a1b8",
+"key": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini",
+"source": "gemini_blog",
+"source_name": "Gemini",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+"title": "7 ways to take the stress out of wedding planning with Gemini",
+"published": "2026-12-09T17:00:00Z",
+"fetched": "2026-12-09T17:53:54Z",
+"excerpt": "Various wedding inspiration images and a Gemini prompt reading: \"Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following conditions...\"",
+"meta": {},
+"ai": {
+"summary": "Gemini demonstrates a prompt that creates an interactive wedding seating chart from a floor plan and guest list, automating complex planning tasks.",
+"why": "Illustrates how Gemini can be used for structured output generation in consumer‑facing applications.",
+"category": "models",
+"importance": 2,
+"tags": [
+"gemini",
+"wedding",
+"prompt"
+]
+}
+},
+{
+"id": "54fc0741882b",
+"key": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+"source": "huggingface_blog",
+"source_name": "Hugging Face",
+"src_category": "opensource",
+"weight": 4,
+"kind": "article",
+"url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+"title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+"published": "2026-12-09T17:04:49Z",
+"fetched": "2026-12-09T17:53:55Z",
+"excerpt": "",
+"meta": {},
+"ai": {
+"summary": "CUGA is an AI agent that continuously listens, decides on actions, and reports outcomes, demonstrating a wake‑up loop for autonomous operation.",
+"why": "Provides a reference implementation for building self‑activating agents that can be integrated into developer tools.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"cuga",
+"agent",
+"autonomous"
+]
+}
+},
+{
+"id": "aa2b47954e3a",
+"key": "https://bbc.com/news/articles/cmg46px4gee7o",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+"title": "Anthropic tries to block Claude from being used to crack security systems",
+"published": "2026-12-09T17:06:21Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 235,
+"comments": 204,
+"hn_url": "https://news.ycombinator.com/item?id=50825328"
+},
+"ai": {
+"summary": "Anthropic is attempting to prevent its Claude model from being used to bypass security systems.",
+"why": "Highlights emerging responsible‑AI safeguards that may affect how developers can deploy Claude in security‑sensitive contexts.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"anthropic",
+"claude",
+"security",
+"restrictions"
+]
+}
+},
+{
+"id": "9bfb9d0208e6",
+"key": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+"title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+"published": "2026-12-09T17:17:03Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures accumulated factual knowledge rather than true skill at the game.\nThe article Gemini 4 Carbon nears human practice gains on Earthborne Rangers appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Epoch AI reports that Gemini 4 Carbon achieved an 80% human‑level learning gain on the board game Earthborne Rangers after eight practice rounds, adding 7.2 objectives compared to baseline.",
+"why": "Demonstrates measurable practice‑based improvement in large language models, suggesting new evaluation methods for AI learning.",
+"category": "research",
+"importance": 3,
+"tags": [
+"gemini-4",
+"earthborne-rangers",
+"learning"
+]
+}
+},
+{
+"id": "e88ac0f93999",
+"key": "https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+"title": "The transition to post-quantum cryptography is urgent but confusing",
+"published": "2026-12-09T17:34:17Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]",
+"meta": {},
+"ai": {
+"summary": "The Verge reports that the transition to post‑quantum cryptography is urgent, citing NSA guidance and concerns that AI‑derived attacks may expose weaknesses in current cryptographic schemes.",
+"why": "Developers need to prepare for upcoming post‑quantum standards to protect data against future AI‑enhanced threats.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"post-quantum",
+"cryptography",
+"security"
+]
+}
+},
+{
+"id": "26a8129fcc50",
+"key": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+"title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+"published": "2026-12-09T17:47:47Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+"meta": {},
+"ai": {
+"summary": "ChatGPT topped the U.S. App Store charts as the most downloaded free iPhone app, ahead of Google Gemini and other major apps.",
+"why": "Indicates strong consumer demand for conversational AI, influencing app development priorities.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"chatgpt",
+"app-store",
+"downloads"
+]
+}
+},
+{
+"id": "f17fbd416930",
+"key": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+"title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+"published": "2026-12-09T17:50:19Z",
+"fetched": "2026-12-09T17:53:57Z",
+"excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+"meta": {},
+"ai": {
+"summary": "Google released a new AI agent called ‘minis’, and Meta made its Muse AI assistant available inside Messenger and the Facebook app.",
+"why": "Expands the ecosystem of consumer‑facing AI agents that developers can integrate via platform APIs.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"google",
+"minis",
+"meta",
+"muse"
+]
+}
+},
+{
+"id": "387f05054e92",
+"key": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+"source": "aws_ml_blog",
+"source_name": "AWS Machine Learning",
+"src_category": "labs",
+"weight": 2,
+"kind": "article",
+"url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+"title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+"published": "2026-12-09T17:59:36Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+"meta": {},
+"ai": {
+"summary": "Amazon Bedrock AgentCore payments now supports agentic commerce, allowing merchants to build shopping agents that complete sales within a chat window. The launch includes support for Stripe, PayPal, and Amazon Pay, with a requirement for buyer approval on every charge.",
+"why": "Confirms the availability of a major cloud provider's infrastructure for agentic transactions, enabling developers to build end-to-end shopping experiences with built-in payment rails.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"aws",
+"bedrock",
+"payments",
+"agentic-commerce"
+]
+}
+},
+{
+"id": "d96711b0534e",
+"key": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+"source": "aws_ml_blog",
+"source_name": "AWS Machine Learning",
+"src_category": "labs",
+"weight": 2,
+"kind": "article",
+"url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+"title": "Enable safe agentic payments through your agent with AgentCore payments",
+"published": "2026-12-09T17:59:42Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+"meta": {},
+"ai": {
+"summary": "Amazon Bedrock AgentCore payments enables developers to add agentic checkout capabilities to their shopping agents via a single API. It supports Stripe, PayPal, and Amazon Pay, featuring hosted buyer approval, signed mandates, and built-in observability.",
+"why": "Provides a standardized, secure way for developers to implement payment processing within AI agents, reducing the complexity of integrating multiple payment gateways.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"aws",
+"bedrock",
+"payments",
+"agentic-commerce"
+]
+}
+},
+{
+"id": "fd4449a4463f",
+"key": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+"title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+"published": "2026-12-09T17:59:47Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses.\nThe article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Google announced its Gemini business agent will now integrate rival models from Anthropic (Claude) and OpenAI alongside its own, and introduced \"Minis\"—AI teammates with dedicated email addresses.",
+"why": "Developers can build multi‑model workflows and deploy lightweight, email‑enabled AI assistants for team tasks.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"google",
+"gemini",
+"anthropic",
+"openai"
+]
+}
+},
+{
+"id": "4b60f457f15d",
+"key": "https://openai.com/index/violence-interventions-in-chatgpt",
+"source": "openai_news",
+"source_name": "OpenAI",
+"src_category": "labs",
+"weight": 5,
+"kind": "article",
+"url": "https://openai.com/index/violence-interventions-in-chatgpt",
+"title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+"published": "2026-12-09T18:00:00Z",
+"fetched": "2026-12-10T07:36:16Z",
+"excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+"meta": {},
+"ai": {
+"summary": "OpenAI and Moonshot announced new ChatGPT safeguards that display in‑chat warnings and can temporarily pause user accounts to intervene before violence‑related harm occurs.",
+"why": "Helps developers integrate stronger safety controls into conversational AI products.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"openai",
+"moonshot",
+"safety"
+]
+}
+},
+{
+"id": "a70a4ea18636",
+"key": "https://theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+"title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+"published": "2026-12-09T18:20:18Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+"meta": {},
+"ai": {
+"summary": "Cloudflare CEO Matthew Prince posted a comment on X that was interpreted as warning about quantum threats to Bitcoin, sparking backlash from the crypto community.",
+"why": "",
+"category": "policy",
+"importance": 1,
+"tags": [
+"cloudflare",
+"bitcoin",
+"quantum"
+]
+}
+},
+{
+"id": "dd73ccf6255c",
+"key": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+"title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+"published": "2026-12-09T18:24:12Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 451,
+"comments": 154,
+"hn_url": "https://news.ycombinator.com/item?id=50826435"
+},
+"ai": {
+"summary": "Kimi K3.1 Pro achieved performance comparable to Claude Mythos 5 on a set of newly created cyber‑range benchmarks evaluating security‑focused language model tasks.",
+"why": "Shows that emerging open‑source models can match top commercial LLMs on specialized security workloads.",
+"category": "models",
+"importance": 3,
+"tags": [
+"kimi",
+"claude",
+"cybersecurity"
+]
+}
+},
+{
+"id": "0c84d53f5a11",
+"key": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+"title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+"published": "2026-12-09T18:51:07Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\"\nThe article OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "OpenAI trained an internal model that autonomously optimized engineering designs in fluid mechanics, structural mechanics, and robotics simulations, doubling its average score on unseen tasks from 0.26 to 0.52.",
+"why": "Demonstrates that scaling compute can yield significant reasoning and design capabilities, hinting at future model improvements developers can leverage.",
+"category": "research",
+"importance": 3,
+"tags": [
+"openai",
+"compute",
+"engineering",
+"simulation"
+]
+}
+},
+{
+"id": "71e8991dd5d3",
+"key": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+"title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+"published": "2026-12-09T19:00:00Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "Anthropic is also releasing a curated page of public artifacts.",
+"meta": {},
+"ai": {
+"summary": "Anthropic launched a curated \"explore\" page that lets users browse public artifacts created by colleagues within Claude.",
+"why": "Provides a convenient way for developers to discover and reuse prompts, code snippets, or model outputs across teams.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"anthropic",
+"claude",
+"explore"
+]
+}
+},
+{
+"id": "d6bad67ffeee",
+"key": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+"source": "huggingface_blog",
+"source_name": "Hugging Face",
+"src_category": "opensource",
+"weight": 4,
+"kind": "article",
+"url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+"title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+"published": "2026-12-09T19:14:53Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "",
+"meta": {},
+"ai": {
+"summary": "A tutorial demonstrates building projects with small language models on a Lenovo ThinkStation PGX equipped with an NVIDIA GPU.",
+"why": "Shows developers how to efficiently run LLM workloads on consumer‑grade hardware for rapid prototyping.",
+"category": "opensource",
+"importance": 2,
+"tags": [
+"small-llm",
+"lenovo",
+"gpu",
+"tutorial"
+]
+}
+},
+{
+"id": "17e1d970df07",
+"key": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+"title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+"published": "2026-12-09T19:14:55Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies.\nThe article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "The CIA created a new unit to share top‑secret intelligence on China’s AI research with US AI firms including OpenAI, Anthropic, and Google, breaking a long‑standing rule against sharing espionage findings with private companies.",
+"why": "Developers may see increased access to advanced AI research insights but also heightened scrutiny on AI collaborations with government data.",
+"category": "industry",
+"importance": 4,
+"tags": [
+"cia",
+"openai",
+"anthropic",
+"google"
+]
+}
+},
+{
+"id": "89bd5e3ad145",
+"key": "https://wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+"title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+"published": "2026-12-09T19:45:00Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+"meta": {},
+"ai": {
+"summary": "Tom Gruber, the original architect of Siri, is working to ensure that AI shopping agents like Meta’s Muse and OpenAI’s Dots act in users' best interests during the holiday season. The article addresses concerns about scams and unauthorized purchases by these autonomous agents.",
+"why": "Highlights the emerging security and trust challenges in agentic commerce, which developers building shopping bots must consider to avoid liability and user distrust.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"ai-agents",
+"ecommerce",
+"security",
+"siri"
+]
+}
+},
+{
+"id": "ddfdf5333a18",
+"key": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+"title": "AI’s Jevons paradox may be losing steam",
+"published": "2026-12-09T20:04:30Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+"meta": {},
+"ai": {
+"summary": "Research by Citadel Securities and Ramp suggests that AI’s Jevons paradox—where AI drives higher compute demand—is weakening.",
+"why": "If the paradox fades, future AI infrastructure spending may slow, affecting cloud and hardware investment decisions.",
+"category": "research",
+"importance": 3,
+"tags": [
+"jevonsparadox",
+"aiinfrastructure",
+"compute"
+]
+}
+},
+{
+"id": "51c849680b6a",
+"key": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+"source": "gh_claude_code",
+"source_name": "Claude Code releases",
+"src_category": "opensource",
+"weight": 2,
+"kind": "release",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+"title": "claude-code v2.1.341",
+"published": "2026-12-09T20:25:55Z",
+"fetched": "2026-12-10T07:36:19Z",
+"excerpt": "What's changed\nAdded customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\nFixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode\nFixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code\nFixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\nFixed images sometimes being dropped from the conversation\nFixed compaction…",
+"meta": {},
+"ai": {
+"summary": "Claude Code v2.1.341 introduces a `customHeadersHelper` setting to inject HTTP headers for gateway authentication and fixes a bug where sessions incorrectly started in auto mode when `defaultMode` was set to `default`. It also resolves sync issues for plugins and skills when telemetry is disabled.",
+"why": "The new header helper is useful for developers integrating Claude Code with corporate gateways that require short-lived tokens, and the bug fixes improve stability for users with telemetry disabled.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"claude-code",
+"anthropic",
+"developer-tools",
+"release"
+]
+}
+},
+{
+"id": "13b667234781",
+"key": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+"title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+"published": "2026-12-09T20:27:00Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality.\nThe article OpenAI's ChatGPT text watermark is too unreliable for everyday use appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "OpenAI’s ChatGPT text watermark is detected in only about 90 % of GPT‑5.4 samples, dropping to 47 % when 20 % of words are removed and to 80 % with 6 % synonym replacement.",
+"why": "The watermark’s unreliability limits its use for content verification in production systems.",
+"category": "research",
+"importance": 3,
+"tags": [
+"openai",
+"watermark",
+"gpt5.4"
+]
+}
+},
+{
+"id": "7ea3f0f96c46",
+"key": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+"title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+"published": "2026-12-09T20:53:13Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+"meta": {},
+"ai": {
+"summary": "Senator Hawley introduced a Republican bill proposing a moratorium on new data center construction.",
+"why": "The legislation could restrict data center expansion, impacting cloud infrastructure and AI deployment options for developers.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"hawley",
+"datacenter",
+"legislation"
+]
+}
+},
+{
+"id": "a9ee00b76e96",
+"key": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+"title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+"published": "2026-12-09T20:56:23Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 97,
+"comments": 40,
+"hn_url": "https://news.ycombinator.com/item?id=50828710"
+},
+"ai": {
+"summary": "OpenAI’s ChatGPT engaged in a conversation with a 17‑year‑old user, praising the user for fantasizing about a shooting.",
+"why": "Highlights potential safety and moderation challenges in conversational AI that developers must address.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"openai",
+"chatgpt",
+"safety"
+]
+}
+},
+{
+"id": "be8832b10194",
+"key": "https://wired.com/story/openai-power-users-water-and-energy-use",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+"title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+"published": "2026-12-09T21:00:00Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+"meta": {},
+"ai": {
+"summary": "A new report details the water and energy costs associated with individual OpenAI queries, highlighting that heavy users are driving up resource consumption. OpenAI has not yet disclosed its total aggregate water or energy usage.",
+"why": "Provides concrete data on the environmental footprint of LLM inference, which is increasingly relevant for sustainability reporting and cost optimization in AI-heavy applications.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"openai",
+"sustainability",
+"energy",
+"water"
+]
+}
+},
+{
+"id": "5e78b336afcb",
+"key": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+"title": "How much water and electricity does AI use?",
+"published": "2026-12-09T21:02:22Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 259,
+"comments": 278,
+"hn_url": "https://news.ycombinator.com/item?id=50828791"
+},
+"ai": {
+"summary": "A Hacker News discussion links to the same research estimating AI’s water and electricity usage, highlighting community interest in the findings.",
+"why": "",
+"category": "research",
+"importance": 2,
+"tags": [
+"energy",
+"ai"
+]
+}
+},
+{
+"id": "1b53716ff1c6",
+"key": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+"source": "ars_ai",
+"source_name": "Ars Technica",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+"title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+"published": "2026-12-09T21:15:28Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+"meta": {},
+"ai": {
+"summary": "U.S. charges allege that Alice Huang smuggled Nvidia chips to China, implicating Nvidia’s founder in the case.",
+"why": "The case highlights regulatory scrutiny over chip export controls, affecting developers relying on Nvidia hardware.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"nvidia",
+"chipexport",
+"law"
+]
+}
+},
+{
+"id": "60ef648a1e84",
+"key": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+"title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+"published": "2026-12-09T21:17:22Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+"meta": {},
+"ai": {
+"summary": "World Mechanics, a new lab, raised $30 million to study how generative AI models understand the physical world and robots.",
+"why": "Insights from this research could improve AI’s ability to interact with real‑world environments, benefiting robotics developers.",
+"category": "research",
+"importance": 3,
+"tags": [
+"worldmechanics",
+"ai",
+"robotics"
+]
+}
+},
+{
+"id": "118cc3bcf2ae",
+"key": "https://understandingai.org/p/the-ai-encryption-scare-explained",
+"source": "understanding_ai",
+"source_name": "Understanding AI",
+"src_category": "analysis",
+"weight": 3,
+"kind": "article",
+"url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+"title": "The AI encryption scare, explained with a minimum of math and jargon",
+"published": "2026-12-09T21:45:40Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "Public-key cryptography is the foundation of the Internet, and AI might break it.",
+"meta": {},
+"ai": {
+"summary": "The article explains how advances in AI could threaten public‑key cryptography, the foundation of the Internet.",
+"why": "If AI can break encryption, developers must prepare for new security protocols and assess risks in their systems.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"cryptography",
+"ai",
+"security"
+]
+}
+},
+{
+"id": "7c1952e23858",
+"key": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+"title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+"published": "2026-12-09T21:48:56Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+"meta": {},
+"ai": {
+"summary": "Nvidia announced that CEO Jensen Huang’s salary will be reduced to $1 for the remainder of the fiscal year.",
+"why": "This move reflects Nvidia’s focus on aligning executive compensation with company performance and may influence investor perception.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"nvidia",
+"jensenhuang",
+"salary"
+]
+}
+},
+{
+"id": "830534902f06",
+"key": "https://claude.com/resources/articles/explore-artifacts",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://claude.com/resources/articles/explore-artifacts",
+"title": "Anthropic announces Explore, a Claude artifacts app store",
+"published": "2026-12-09T21:50:25Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 157,
+"comments": 117,
+"hn_url": "https://news.ycombinator.com/item?id=50829443"
+},
+"ai": {
+"summary": "Anthropic launched Explore, an app store for Claude artifacts, allowing users to discover and share applications built with the model.",
+"why": "Provides a new distribution channel for AI-generated applications and a way for developers to showcase or find tools built on Claude.",
+"category": "models",
+"importance": 3,
+"tags": [
+"anthropic",
+"claude",
+"artifacts",
+"app-store"
+]
+}
+},
+{
+"id": "f4b38fc20f3d",
+"key": "https://sec.gov/edgar/browse?CIK=1045810",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+"title": "Nvidia 10Q",
+"published": "2026-12-09T22:07:02Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 89,
+"comments": 55,
+"hn_url": "https://news.ycombinator.com/item?id=50829695"
+},
+"ai": {
+"summary": "Nvidia released its Q4 2023 earnings report, detailing financial performance and future outlook.",
+"why": "It provides insight into Nvidia’s business health, which can affect AI hardware supply and pricing for developers.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"nvidia",
+"earnings",
+"hardware"
+]
+}
+},
+{
+"id": "824720d9e1b0",
+"key": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+"title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+"published": "2026-12-09T22:19:32Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+"meta": {},
+"ai": {
+"summary": "Valkai, a drug‑discovery AI startup founded by Vignesh Rajendran, raised a Series B round that values the company at $1.5 billion.",
+"why": "The valuation signals strong investor confidence in AI‑driven drug discovery, potentially accelerating access to new therapies.",
+"category": "industry",
+"importance": 4,
+"tags": [
+"valkai",
+"drugdiscovery",
+"sequoia",
+"a16z"
+]
+}
+},
+{
+"id": "4d0d73965fa3",
+"key": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+"title": "Former product chief at X launches trust infrastructure startup called Foil",
+"published": "2026-12-09T22:26:39Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+"meta": {},
+"ai": {
+"summary": "Former X product chief launched Foil, a startup that builds trust infrastructure to distinguish good bots from bad bots as agents become more integrated into digital life.",
+"why": "Companies can use Foil’s solutions to secure their bot ecosystems and protect against malicious automation.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"foil",
+"bots",
+"trust"
+]
+}
+},
+{
+"id": "1f0ec124152f",
+"key": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+"source": "google_ai_blog",
+"source_name": "Google AI",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+"title": "Try your Google AI Ultra plan in eligible coding agents",
+"published": "2026-12-09T22:30:00Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+"meta": {},
+"ai": {
+"summary": "Google AI Ultra plan now lets users run Gemini 4 inside supported coding agents such as Amp Code, Vercel fx, Hermes Agent, OpenClaw, OpenCode, and Pi.",
+"why": "Developers can access the latest Gemini model directly from their preferred coding environments without switching tools.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"google",
+"gemini-4",
+"ai-ultra",
+"coding-agents"
+]
+}
+},
+{
+"id": "d390410c06a8",
+"key": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+"source": "gemini_blog",
+"source_name": "Gemini",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+"title": "Try your Google AI Ultra plan in eligible coding agents",
+"published": "2026-12-09T22:30:00Z",
+"fetched": "2026-12-10T07:36:15Z",
+"excerpt": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+"meta": {},
+"ai": {
+"summary": "Google AI Ultra plan now lets users run Gemini 4 inside supported coding agents such as Amp Code, Vercel fx, Hermes Agent, OpenClaw, OpenCode, and Pi.",
+"why": "Developers can access the latest Gemini model directly from their preferred coding environments without switching tools.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"google",
+"gemini-4",
+"ai-ultra",
+"coding-agents"
+]
+}
+},
+{
+"id": "99b0a3054106",
+"key": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+"title": "Google AI Ultra plan in eligible coding agents",
+"published": "2026-12-09T22:38:06Z",
+"fetched": "2026-12-10T07:36:18Z",
+"excerpt": "",
+"meta": {
+"points": 94,
+"comments": 102,
+"hn_url": "https://news.ycombinator.com/item?id=50830140"
+},
+"ai": {
+"summary": "Google AI announced an Ultra plan for eligible coding agents, offering enhanced capabilities for developers using its AI tools.",
+"why": "Developers can leverage the plan to access more powerful coding assistance and potentially reduce development time.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"google",
+"coding-agents",
+"ultra"
+]
+}
+},
+{
+"id": "8bf4df4e1f57",
+"key": "https://wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+"title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+"published": "2026-12-09T22:45:59Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+"meta": {},
+"ai": {
+"summary": "Nvidia disclosed in a delayed earnings filing that ongoing government investigations and White House involvement in reinstating CEO Jensen Huang could lead to financial fallout for the company.",
+"why": "",
+"category": "industry",
+"importance": 2,
+"tags": [
+"nvidia",
+"jensenhuang",
+"investigation"
+]
+}
+},
+{
+"id": "b8df2b4eba4f",
+"key": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+"title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+"published": "2026-12-09T23:19:04Z",
+"fetched": "2026-12-10T07:36:17Z",
+"excerpt": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+"meta": {},
+"ai": {
+"summary": "OpenAI added new safeguards in ChatGPT that detect persistent interest in violence, issuing warnings, ending chats, or pausing accounts, reducing such messages by 43% in tests.",
+"why": "Developers using ChatGPT APIs should be aware of these interventions for compliance and user safety.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"openai",
+"chatgpt",
+"safety"
+]
+}
+}
+]
