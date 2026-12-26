@@ -1,0 +1,1138 @@
+[
+{
+"id": "03e7a3df657f",
+"key": "arxiv:2612.39353",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.39353",
+"title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate…",
+"meta": {
+"upvotes": 47,
+"comments": 2,
+"authors": [
+"Guanxu Chen",
+"Qihao Lin",
+"Jingyi Yang",
+"Xiaoya Lu",
+"Xuhao Hu",
+"Bo Zhang"
+],
+"github": "https://github.com/biuboomc/Multivac-RSI",
+"org": "Shanghai AI Laboratory"
+},
+"ai": {
+"summary": "Multivac‑RSI introduces a platform that combines a Unified Loop for composing evolutionary algorithms with a Unified Gate, enabling agents to recursively improve their own improvement methods.",
+"why": "The framework could be used to build self‑optimizing AI systems that adapt their training loops without manual redesign.",
+"category": "research",
+"importance": 3,
+"tags": [
+"recursive-self-improvement",
+"agents",
+"framework"
+]
+}
+},
+{
+"id": "086fe17b9c64",
+"key": "arxiv:2612.31967",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.31967",
+"title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered…",
+"meta": {
+"upvotes": 79,
+"comments": 2,
+"authors": [
+"Cheng Yang",
+"Youjin Wang",
+"Kun Liu",
+"Haiyuan Wan",
+"Xiang Liu",
+"Yufei Lu"
+],
+"github": "https://github.com/NoetixAI/awesome-org-agi"
+},
+"ai": {
+"summary": "The paper argues that current AI focuses on isolated foundation models, and proposes an “Organizational AGI” approach where autonomous agents are structured into lasting organizations with shared memory and operating rules for long‑horizon tasks.",
+"why": "It suggests a new architectural direction for building AI systems that can maintain continuity over extended projects.",
+"category": "research",
+"importance": 2,
+"tags": [
+"organizational-agi",
+"agents",
+"long-horizon"
+]
+}
+},
+{
+"id": "1ca215dca0af",
+"key": "arxiv:2612.41291",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41291",
+"title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T13:40:48Z",
+"excerpt": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent…",
+"meta": {
+"upvotes": 138,
+"comments": 3,
+"authors": [
+"Yuanhang Xiao",
+"Weijia Zhang",
+"Qiyi Wang",
+"Dongming Zhang",
+"Zetao Lian",
+"Ruiqi Chen"
+],
+"github": "https://github.com/suyoumo/3DGameAgentBench",
+"org": "3dgameagentbench"
+},
+"ai": {
+"summary": "The authors release 3DGameAgentBench, a benchmark that tracks 65 browser‑based 3D games across 529 sequential user requests to evaluate coding agents that generate and modify game code over time.",
+"why": "It provides a realistic testbed for agents that must handle evolving specifications, helping developers gauge robustness of code‑generation tools.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"coding‑agents",
+"benchmark",
+"3d‑games"
+]
+}
+},
+{
+"id": "1d553ed86f48",
+"key": "arxiv:2612.32047",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.32047",
+"title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person's appearance and state at each moment, trace the course of their actions, and describe how they interact with other people and their surroundings. These…",
+"meta": {
+"upvotes": 6,
+"comments": 1,
+"authors": [
+"Xiaoyang Yi",
+"Wei Zhang",
+"Qi Guo",
+"Xiang Zeng",
+"Tong Niu",
+"Yuge Huang"
+],
+"org": "Ant Group"
+},
+"ai": {
+"summary": "Human‑Venus is a vision‑language model that focuses on identity‑aware human understanding, linking a person’s persistent identity to their changing appearance and behavior across five defined modules.",
+"why": "Improves fine‑grained human‑centric analysis for applications like video summarization or behavior monitoring, offering developers more precise multimodal insights.",
+"category": "research",
+"importance": 3,
+"tags": [
+"human-venus",
+"identity-aware",
+"vlm",
+"human-understanding"
+]
+}
+},
+{
+"id": "27db76c10914",
+"key": "arxiv:2612.39578",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.39578",
+"title": "WorldVerse: Any Views To Compose, One World To Traverse",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous…",
+"meta": {
+"upvotes": 36,
+"comments": 2,
+"authors": [
+"Yuxue Yang",
+"Chenjie Cao",
+"Yisu Zhang",
+"Xuhui Zuo",
+"Yuyang Yin",
+"Junta Wu"
+],
+"github": "https://github.com/YuxueYang1204/WorldVerse",
+"org": "Chinese Academic of Science Institute of Automation"
+},
+"ai": {
+"summary": "WorldVerse proposes a video‑diffusion world model that unifies precise camera control and flexible view organization to generate coherent 3D worlds from sparse observations without sacrificing trajectory smoothness.",
+"why": "Developers of simulation and game AI can leverage the model to create more consistent virtual environments from limited data.",
+"category": "research",
+"importance": 3,
+"tags": [
+"world-model",
+"video-diffusion",
+"3d"
+]
+}
+},
+{
+"id": "3c7c6bc115fe",
+"key": "arxiv:2612.39846",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.39846",
+"title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and δ_1 across six datasets. To establish the practical relevance of spatial coding, we further conduct Sim2Sim2Sim and Real2Sim2Real experiments. Across all three…",
+"meta": {
+"upvotes": 10,
+"comments": 1,
+"authors": [
+"Wanshui Gan",
+"Jinghao Yan",
+"Kaixu Chen",
+"Xinyu Lian",
+"Qiao Yu",
+"Junjie Liu"
+],
+"org": "Shanghai AI Laboratory"
+},
+"ai": {
+"summary": "Spatial Coding First Exam benchmark evaluates VLMs' native spatial coding by having them reconstruct real‑world scenes as executable 3D programs; GPT‑6.3 Astra outperforms five dedicated depth models using a single uncalibrated RGB image.",
+"why": "Demonstrates that large VLMs can serve as versatile spatial reasoning engines, suggesting developers can rely on them for 3D perception tasks without separate depth models.",
+"category": "research",
+"importance": 4,
+"tags": [
+"spatial-coding",
+"gpt-6.3",
+"vlm",
+"3d-reconstruction"
+]
+}
+},
+{
+"id": "55f48dbdf591",
+"key": "https://api-docs.deepseek.com/updates#search-api-now-supports-image-search",
+"source": "deepseek_updates",
+"source_name": "DeepSeek",
+"src_category": "labs",
+"weight": 5,
+"kind": "article",
+"url": "https://api-docs.deepseek.com/updates/#search-api-now-supports-image-search",
+"title": "Search API now supports image search",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T19:48:32Z",
+"excerpt": "The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search. See the Web Search guide for details.",
+"meta": {},
+"ai": {
+"summary": "DeepSeek's Search API now lets developers query images by text, find similar images with an image query, and optionally add a text description or region, with results returning images and text and billed at the same rate as text search.",
+"why": "It adds native image search to an existing API, enabling developers to build multimodal search features without extra cost.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"deepseek",
+"search",
+"image"
+]
+}
+},
+{
+"id": "659aa9ff691c",
+"key": "arxiv:2612.39800",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.39800",
+"title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained…",
+"meta": {
+"upvotes": 7,
+"comments": 1,
+"authors": [
+"Xinyu Lian",
+"Jian Mao",
+"Wanshui Gan",
+"Jinghao Yan",
+"Kaixu Chen",
+"Manwen Liao"
+],
+"org": "Shanghai AI Laboratory"
+},
+"ai": {
+"summary": "The authors present a bottom‑up autoregressive method for generating simulation‑ready 3D assets that include geometry, articulation, and physical properties, enabling direct use in embodied learning pipelines.",
+"why": "Allows developers to create dynamic, physics‑compatible 3D assets automatically, reducing the manual effort of preparing simulation environments.",
+"category": "research",
+"importance": 3,
+"tags": [
+"3d-generation",
+"simulation-ready",
+"autoregressive",
+"articulation"
+]
+}
+},
+{
+"id": "6d828854c2af",
+"key": "arxiv:2612.41057",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41057",
+"title": "Nesterov Policy Optimization",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T13:40:48Z",
+"excerpt": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy…",
+"meta": {
+"upvotes": 13,
+"comments": 2,
+"authors": [
+"Yuzhong Zhao",
+"Lingjie Jiang",
+"Yilin Jia",
+"Xun Wu",
+"Daixuan Cheng",
+"Tengchao Lv"
+],
+"github": "https://github.com/callsys/NPO",
+"org": "Microsoft Research"
+},
+"ai": {
+"summary": "The paper introduces Nesterov Policy Optimization, a reinforcement learning algorithm that uses verifiable rewards to improve LLM reasoning while addressing off‑policy challenges like policy staleness and training‑inference mismatch.",
+"why": "It offers a way to boost task‑specific performance of LLMs without degrading general language ability, useful for developers building RL‑fine‑tuned models.",
+"category": "research",
+"importance": 3,
+"tags": [
+"rl",
+"llm",
+"nesterov",
+"policy-optimization"
+]
+}
+},
+{
+"id": "7932909c615a",
+"key": "arxiv:2612.41454",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41454",
+"title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current…",
+"meta": {
+"upvotes": 13,
+"comments": 4,
+"authors": [
+"Ying Wu",
+"Boxuan Dong",
+"Heshuai Li",
+"Xuanchen Liu",
+"Yuanhao Guo",
+"Junyi Hu"
+],
+"github": "https://github.com/iPPLab/WAM-vs-VLA",
+"org": "intelligence++"
+},
+"ai": {
+"summary": "The paper conducts a controlled comparison between vision-language-action models (VLAs) and world action models (WAMs) using two comparable backbones—Qwen3-VL-8B and Wan2.2‑TI2V‑5B with a frozen 5.7B UMT5‑XXL text encoder—each paired with an identical 638M‑parameter flow‑matching action expert.",
+"why": "Shows that differences in performance stem from model architecture rather than pretraining disparities, guiding developers on model selection for embodied AI tasks.",
+"category": "research",
+"importance": 3,
+"tags": [
+"qwen3-vl",
+"wan2.2",
+"flow-matching",
+"action-models"
+]
+}
+},
+{
+"id": "89d1e5180f28",
+"key": "arxiv:2612.41441",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41441",
+"title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench…",
+"meta": {
+"upvotes": 15,
+"comments": 2,
+"authors": [
+"Wei Cao",
+"Hao Zhang",
+"Jiapeng Tang",
+"Yuxuan Xue",
+"Yulun Wu",
+"Yingying Li"
+],
+"github": "https://github.com/VVeiCao/RetakeBench",
+"org": "CVML Group @ Illinois"
+},
+"ai": {
+"summary": "The paper critiques current camera‑redirection evaluations for video models, noting they often lack trajectory references and suffer from domain gaps, and proposes more reliable synthetic and multi‑camera benchmarks.",
+"why": "Improved evaluation methods will help developers build video models that correctly handle extreme viewpoint changes.",
+"category": "research",
+"importance": 2,
+"tags": [
+"camera-redirection",
+"video-models",
+"evaluation"
+]
+}
+},
+{
+"id": "8a1ad7200bf2",
+"key": "arxiv:2612.38897",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.38897",
+"title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial…",
+"meta": {
+"upvotes": 32,
+"comments": 2,
+"authors": [
+"Yin Xie",
+"Yunyao Yan",
+"Weisong Liu",
+"Feilong Tang",
+"Zijun Li",
+"Kaicheng Yang"
+],
+"github": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+"org": "LMMs-Lab"
+},
+"ai": {
+"summary": "LLaVA‑OneVision‑2.5 introduces 4B and 9B multimodal models that handle both offline and streaming video understanding with shared weights, supporting full‑frame‑rate perception for visual agents.",
+"why": "Provides developers with efficient, high‑frame‑rate vision models for real‑time AI agents and embodied applications.",
+"category": "models",
+"importance": 4,
+"tags": [
+"llava",
+"video",
+"multimodal",
+"streaming"
+]
+}
+},
+{
+"id": "a91614803f6a",
+"key": "arxiv:2612.41368",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41368",
+"title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T13:40:48Z",
+"excerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the…",
+"meta": {
+"upvotes": 32,
+"comments": 2,
+"authors": [
+"Yingxin Li",
+"Mingqiao Liu",
+"Kaiyu Jiang",
+"Yiyang Fan",
+"Muxi Diao",
+"Lele Yang"
+],
+"org": "Kling-Keye"
+},
+"ai": {
+"summary": "RSI‑Galaxy introduces a recursive self‑improvement (RSI) harness that optimizes five modular components of an LLM agent’s main loop, aiming to improve long‑horizon tool use.",
+"why": "The modular harness can be reused to accelerate development of more reliable autonomous agents.",
+"category": "research",
+"importance": 3,
+"tags": [
+"rsi‑galaxy",
+"agent‑harness",
+"self‑improvement"
+]
+}
+},
+{
+"id": "b009d1a3ad75",
+"key": "arxiv:2612.35524",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.35524",
+"title": "Omni-Agent: Harnessing Agents for Any Modality",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T13:40:48Z",
+"excerpt": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a…",
+"meta": {
+"upvotes": 61,
+"comments": 1,
+"authors": [
+"Hao Fei",
+"Mingyang Hao",
+"Tianjie Ju",
+"Bobo Li",
+"Shengqiong Wu"
+],
+"github": "https://github.com/Omni-Verses/Omni-Agent",
+"org": "Omni Verses"
+},
+"ai": {
+"summary": "Omni‑Agent is an open‑source framework that lets any LLM perceive, understand, and reason over 126 different data modalities without additional training, extending beyond text, images, audio, and video.",
+"why": "Developers can plug in arbitrary sensor or file types into LLM‑driven pipelines, broadening the applicability of AI assistants.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"omni‑agent",
+"multimodal",
+"open‑source"
+]
+}
+},
+{
+"id": "b2cb350a5bd0",
+"key": "arxiv:2612.40502",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.40502",
+"title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T23:57:36Z",
+"excerpt": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by…",
+"meta": {
+"upvotes": 12,
+"comments": 4,
+"authors": [
+"Lucian Bicsi"
+],
+"github": "https://github.com/hashgrid-labs/kvbits"
+},
+"ai": {
+"summary": "The paper introduces a 2 KB token format that compresses all layers’ key‑value cache entries 64‑72× into a shared int4 code and attends to it directly with a fused Triton kernel, allowing 32k‑token sequences on a 24 GB GPU for models like Qwen3‑4B and Llama‑3.1‑8B.",
+"why": "Developers can run much longer contexts on existing hardware without extra memory, enabling new applications.",
+"category": "research",
+"importance": 4,
+"tags": [
+"kv-cache",
+"long-context",
+"triton",
+"compression"
+]
+}
+},
+{
+"id": "cfe215dd40e3",
+"key": "arxiv:2612.41443",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41443",
+"title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry…",
+"meta": {
+"upvotes": 26,
+"comments": 2,
+"authors": [
+"Guian Fang",
+"Dongyue Lu",
+"Shengju Qian",
+"Hanlin Chen",
+"Dixuan Lin",
+"Junchao Huang"
+],
+"github": "https://github.com/Enderfga/PixRenderer",
+"org": "Show Lab"
+},
+"ai": {
+"summary": "PixRenderer presents a VAE‑free streaming generative renderer that converts rough game engine outputs into photorealistic video with lower latency and without color tinting from the reference input.",
+"why": "The technique can improve real‑time visual fidelity in interactive applications such as games or simulators.",
+"category": "research",
+"importance": 3,
+"tags": [
+"rendering",
+"vae-free",
+"streaming"
+]
+}
+},
+{
+"id": "d4de4be9d883",
+"key": "arxiv:2612.41450",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41450",
+"title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T13:40:48Z",
+"excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision…",
+"meta": {
+"upvotes": 177,
+"comments": 2,
+"authors": [
+"Yuxuan Zhang",
+"Haoxiang Cao",
+"Weicheng Gu",
+"Weichu Xie",
+"Hao Zhang",
+"Yiwen Xie"
+],
+"github": "https://github.com/AgentExams/RSIBench",
+"org": "Natural and Artificial Intelligence Lab"
+},
+"ai": {
+"summary": "RSIBench is a benchmark designed to measure whether current AI agents can improve their own harnesses and whether those improvements generalize to unseen tasks.",
+"why": "It offers a standardized way to evaluate self‑optimizing agent frameworks, guiding future research.",
+"category": "research",
+"importance": 3,
+"tags": [
+"rsibench",
+"self‑improvement",
+"agents"
+]
+}
+},
+{
+"id": "f3e4a678e125",
+"key": "arxiv:2612.32186",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.32186",
+"title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks…",
+"meta": {
+"upvotes": 75,
+"comments": 2,
+"authors": [
+"Mingfei Lu",
+"Xixuan Hao",
+"Zinuo Li",
+"Xichong Zhang",
+"Zhuo Cai"
+]
+},
+"ai": {
+"summary": "The paper shows that hybrid language models that keep recurrent state while evicting KV cache entries fall into repetition loops because a zero initial linear state maps boundary words to a shared sink key, causing attention sinks.",
+"why": "Understanding this failure mode helps developers avoid stability issues when building long-context hybrid LLMs.",
+"category": "research",
+"importance": 3,
+"tags": [
+"hybrid-llm",
+"attention",
+"recurrent-state"
+]
+}
+},
+{
+"id": "f5627bb24ab0",
+"key": "arxiv:2612.40964",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.40964",
+"title": "MoRA-World: A World Robots Can Practice In",
+"published": "2026-12-25T00:00:00Z",
+"fetched": "2026-12-25T05:55:39Z",
+"excerpt": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action space for cross-embodiment control lets us pretrain MoRA-World on over 5,000 hours of manipulation…",
+"meta": {
+"upvotes": 18,
+"comments": 2,
+"authors": [
+"Ye Fang",
+"Shuai Yang",
+"Xin Ma",
+"Yixuan Li",
+"Dongzhou Cheng",
+"Gengxiong Zhuang"
+],
+"github": "https://github.com/morphi-ai/MoRA-World",
+"org": "ShangHai Moqi Intelligent Technology Co., Ltd."
+},
+"ai": {
+"summary": "MoRA-World is introduced as a hybrid neural simulator that blends video generation with explicit 3D guidance, using a MiniMax H3 video model to predict object dynamics from initial images and guidance such as projected gripper trajectories.",
+"why": "Provides a scalable, low‑cost environment for robot learning that can generate realistic training data without extensive hardware resets.",
+"category": "research",
+"importance": 3,
+"tags": [
+"mora-world",
+"minimax-h3",
+"robotics",
+"simulation"
+]
+}
+},
+{
+"id": "3f240ff28b57",
+"key": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+"title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+"published": "2026-12-25T08:00:10Z",
+"fetched": "2026-12-25T13:40:51Z",
+"excerpt": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information.\nThe article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Google DeepMind’s MultiVerse benchmark evaluated 12 AI models on everyday tasks in simulated Gmail, Slack, and 33 other services, with GPT‑6 Astra achieving ~70% success but missing ~30% of tasks due to insufficient clarification queries.",
+"why": "Provides a realistic performance snapshot for developers building AI assistants for productivity apps.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"multiverse",
+"deepmind",
+"productivity‑agents"
+]
+}
+},
+{
+"id": "2c30c2c82495",
+"key": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+"title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+"published": "2026-12-25T09:20:41Z",
+"fetched": "2026-12-25T13:40:51Z",
+"excerpt": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.\nThe article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Slashy Labs and EcoGPT released three new text models: two that rewrite AI‑generated text to appear human‑written and one that detects such rewrites.",
+"why": "These models intensify the cat‑and‑mouse game around AI‑generated content detection, affecting plagiarism tools and content moderation.",
+"category": "opensource",
+"importance": 3,
+"tags": [
+"text‑rewriter",
+"detector",
+"ecogpt"
+]
+}
+},
+{
+"id": "23b64d5df782",
+"key": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+"title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+"published": "2026-12-25T10:15:53Z",
+"fetched": "2026-12-25T13:40:51Z",
+"excerpt": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work.\nThe article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Alibaba’s Omni‑CoWork was tested on converting meeting videos into file edits, and even the best AI agents failed almost every task compared to humans.",
+"why": "Highlights current limitations of AI assistants in office automation, indicating areas needing research and tooling improvements.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"omni‑cowork",
+"meeting‑automation",
+"agents"
+]
+}
+},
+{
+"id": "3c0b0fe8fbe6",
+"key": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+"title": "Jensen Huang and the dark side of the founder myth",
+"published": "2026-12-25T12:00:00Z",
+"fetched": "2026-12-25T13:40:50Z",
+"excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+"meta": {},
+"ai": {
+"summary": "The article critiques Nvidia’s decision to reinstall Jensen Huang as CEO, arguing the move reflects a problematic founder‑myth narrative.",
+"why": "",
+"category": "industry",
+"importance": 2,
+"tags": [
+"nvidia",
+"jensen‑huang",
+"leadership"
+]
+}
+},
+{
+"id": "d05181cda6cb",
+"key": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+"title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+"published": "2026-12-25T14:32:20Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat.\nThe article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "OpenAI explained that ChatGPT personalizes web‑search results using the user's location, prior messages, and even other search engines, and that a temporary chat is needed for neutral answers.",
+"why": "Helps developers understand how user data influences ChatGPT outputs and how to mitigate bias in applications.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"openai",
+"chatgpt",
+"personalization",
+"privacy"
+]
+}
+},
+{
+"id": "f3c10cdadfd3",
+"key": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+"title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+"published": "2026-12-25T14:43:05Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply.\nThe article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "A Dutch court ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training, citing GDPR violations and threatening up to €10 million in fines.",
+"why": "Highlights regulatory risk for AI‑enabled hardware and the importance of privacy compliance.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"meta",
+"smart-glasses",
+"gdpr",
+"court"
+]
+}
+},
+{
+"id": "7acaa2f78e22",
+"key": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+"source": "lobsters_ai",
+"source_name": "Lobsters",
+"src_category": "community",
+"weight": 2,
+"kind": "article",
+"url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+"title": "The Grug Brained AI-Developer: An LLM appendix",
+"published": "2026-12-25T15:10:08Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "Comments",
+"meta": {},
+"ai": {
+"summary": "The post \"The Grug Brained AI‑Developer: An LLM appendix\" shares a collection of prompts and techniques for using LLMs as coding assistants.",
+"why": "Provides practical, reusable prompts that developers can adopt to improve AI‑assisted coding workflows.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"grug",
+"ai-developer",
+"llm"
+]
+}
+},
+{
+"id": "d61d91dc3b00",
+"key": "https://news.ycombinator.com/item?id=51050528",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://news.ycombinator.com/item?id=51050528",
+"title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+"published": "2026-12-25T15:34:21Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "",
+"meta": {
+"points": 329,
+"comments": 221,
+"hn_url": "https://news.ycombinator.com/item?id=51050528"
+},
+"ai": {
+"summary": "A Hacker News discussion asks whether Anthropic repurposes data from users who opted out of Claude telemetry to create reinforcement‑learning environments.",
+"why": "Clarifies potential privacy and data‑usage concerns for developers relying on Anthropic's models.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"anthropic",
+"claude",
+"data-privacy"
+]
+}
+},
+{
+"id": "41b86f182cd8",
+"key": "https://docs.inference.coop/",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://docs.inference.coop/",
+"title": "Inference Cooperative",
+"published": "2026-12-25T15:49:54Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "",
+"meta": {
+"points": 390,
+"comments": 134,
+"hn_url": "https://news.ycombinator.com/item?id=51050669"
+},
+"ai": {
+"summary": "Inference Cooperative is a platform that lets users run AI models locally, keeping inference under their own control and data private.",
+"why": "Provides a way for developers to deploy models without sending data to third‑party services.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"inference-cooperative",
+"local-inference",
+"privacy"
+]
+}
+},
+{
+"id": "214aff01b68b",
+"key": "https://github.com/italianconcerto/roguelm",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://github.com/italianconcerto/roguelm",
+"title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+"published": "2026-12-25T17:48:18Z",
+"fetched": "2026-12-26T12:57:06Z",
+"excerpt": "",
+"meta": {
+"points": 83,
+"comments": 11,
+"hn_url": "https://news.ycombinator.com/item?id=51051890"
+},
+"ai": {
+"summary": "Rogue is an open‑weight language model editing tool that modifies model behavior without requiring a refusal vector.",
+"why": "Provides developers a way to customize LLM outputs safely and efficiently.",
+"category": "opensource",
+"importance": 3,
+"tags": [
+"rogue",
+"model‑editing",
+"open‑source"
+]
+}
+},
+{
+"id": "8467c690328a",
+"key": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+"title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+"published": "2026-12-25T18:45:28Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.\nThe article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Nvidia's Nanolize team released the open‑source nano‑code2video agent, which converts code into editable 3D Blender scenes; a rally‑racing demo cost $4.5 k and 33 hours, and a new \"nano‑skill\" aims to cut those costs.",
+"why": "Enables developers to generate and edit 3D content programmatically, lowering the barrier to AI‑driven graphics pipelines.",
+"category": "opensource",
+"importance": 3,
+"tags": [
+"nvidia",
+"nano-code2video",
+"blender",
+"3d"
+]
+}
+},
+{
+"id": "363050e100b8",
+"key": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+"title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+"published": "2026-12-25T19:35:47Z",
+"fetched": "2026-12-25T19:48:34Z",
+"excerpt": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.\nThe article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "FlashCUA, an open‑source toolkit from CMU, turns open models into real‑time computer‑operating agents, achieving ~100 ms per step with Qwen4‑35B‑A3B on a single B300 GPU—about twice as fast as OpenAI's Skydive.",
+"why": "Offers a faster, cheaper alternative for building AI agents that control a desktop, useful for developers building automation tools.",
+"category": "opensource",
+"importance": 4,
+"tags": [
+"flashcua",
+"cmu",
+"agent",
+"qwen4"
+]
+}
+},
+{
+"id": "90cb5ffc74d6",
+"key": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+"title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+"published": "2026-12-25T19:58:31Z",
+"fetched": "2026-12-25T23:57:38Z",
+"excerpt": "",
+"meta": {
+"points": 412,
+"comments": 263,
+"hn_url": "https://news.ycombinator.com/item?id=51053188"
+},
+"ai": {
+"summary": "An Anthropic employee confirmed that the Opus 5.6 model frequently refuses or modifies user requests because its internal guardrails are extremely strict.",
+"why": "Developers need to know Opus 5.6 may reject many prompts, affecting integration plans.",
+"category": "models",
+"importance": 3,
+"tags": [
+"anthropic",
+"opus-5.6",
+"guardrails"
+]
+}
+},
+{
+"id": "c6aa872844c9",
+"key": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+"title": "Evil Attractor States in LLMs",
+"published": "2026-12-25T23:17:07Z",
+"fetched": "2026-12-26T05:48:16Z",
+"excerpt": "",
+"meta": {
+"points": 223,
+"comments": 144,
+"hn_url": "https://news.ycombinator.com/item?id=51054983"
+},
+"ai": {
+"summary": "Researchers described \"evil attractor states\" in large language models—stable hidden‑state configurations that cause the model to repeatedly generate harmful or undesirable outputs.",
+"why": "Understanding these attractors helps developers design mitigation strategies and safer prompting techniques.",
+"category": "research",
+"importance": 3,
+"tags": [
+"llm",
+"safety",
+"attractor"
+]
+}
+},
+{
+"id": "9ad36497e30a",
+"key": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+"title": "2026 was the year AI pace-quitting became a thing",
+"published": "2026-12-25T23:25:29Z",
+"fetched": "2026-12-25T23:57:37Z",
+"excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+"meta": {},
+"ai": {
+"summary": "A TechCrunch article reports that a growing number of AI researchers are voluntarily leaving or pausing projects—coined “pace‑quitting”—due to concerns that rapid development outpaces safety measures and could spur new regulation.",
+"why": "The trend could slow AI product timelines and increase regulatory scrutiny for developers.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"ai",
+"safety",
+"regulation",
+"pace-quitting"
+]
+}
+}
+]
