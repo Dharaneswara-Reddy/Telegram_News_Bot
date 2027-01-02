@@ -1,0 +1,1510 @@
+[
+{
+"id": "1571a3e51261",
+"key": "arxiv:2612.37545",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.37545",
+"title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so…",
+"meta": {
+"upvotes": 17,
+"comments": 5,
+"authors": [
+"Andrea Miele",
+"Riccardo Tripodi",
+"Robin Faro",
+"Kimon Protopapas",
+"Aurelien Lucchi",
+"Ilija Bogunovic"
+],
+"github": "https://github.com/Rhine-AI-Lab/basil",
+"org": "Rhine-AI"
+},
+"ai": {
+"summary": "Basil 1B is a 1‑billion‑parameter diffusion language model trained on 89 billion tokens using 1,500 H200 GPU‑hours, achieving reasoning on math, code, and science with far lower compute than comparable models.",
+"why": "Provides a resource‑efficient reasoning model that developers can fine‑tune or deploy with modest hardware.",
+"category": "models",
+"importance": 4,
+"tags": [
+"basil",
+"diffusion",
+"lm",
+"reasoning"
+]
+}
+},
+{
+"id": "20b3eab7b553",
+"key": "arxiv:2612.32646",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.32646",
+"title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-29T02:55:47Z",
+"excerpt": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from…",
+"meta": {
+"upvotes": 15,
+"comments": 2,
+"authors": [
+"Juhyun Park",
+"Hyunjun Jang",
+"Seungwon Lim",
+"Sunghwan Kim",
+"Junhee Cho",
+"Dongwook Choi"
+],
+"org": "Yonsei University"
+},
+"ai": {
+"summary": "The paper introduces a new benchmark that evaluates multimodal large language models’ ability to remember and retrieve details from recurring daily experiences captured by egocentric (smart‑glass) video streams, focusing on distinguishing similar routines over time.",
+"why": "It provides a standardized way to measure and improve memory capabilities in egocentric assistants, guiding developers building context‑aware AR tools.",
+"category": "research",
+"importance": 3,
+"tags": [
+"multimodal-llm",
+"egocentric",
+"memory",
+"smartglasses"
+]
+}
+},
+{
+"id": "2a0a393f2dc3",
+"key": "arxiv:2612.41334",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41334",
+"title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix…",
+"meta": {
+"upvotes": 18,
+"comments": 3,
+"authors": [
+"Xinyuan Xie",
+"Zheng Yu",
+"Ruijie Zhang",
+"Yibo Feng",
+"Peizheng Yuan",
+"Yexing Zhang"
+],
+"github": "https://github.com/FreedomIntelligence/NumericBridge",
+"org": "FreedomAI"
+},
+"ai": {
+"summary": "NumericBridge is an open‑source framework that diagnoses and mitigates numerical discrepancies that arise when moving large language models between GPU and NPU stacks, covering both inference and supervised training pipelines.",
+"why": "Helps infrastructure engineers ensure reproducible results across heterogeneous hardware without deep NPU expertise.",
+"category": "opensource",
+"importance": 3,
+"tags": [
+"numericbridge",
+"gpu",
+"npu",
+"numerical-discrepancy"
+]
+}
+},
+{
+"id": "682a28af7035",
+"key": "arxiv:2612.27098",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.27098",
+"title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging…",
+"meta": {
+"upvotes": 15,
+"comments": 2,
+"authors": [
+"Qize Yu",
+"Ziteng Cui",
+"Yue Chen",
+"Hongming Chen",
+"Haojun Zhang",
+"Duyu Chen"
+],
+"github": "https://github.com/Skywalker-yqz/SkydiveDuo",
+"org": "XPENG AI"
+},
+"ai": {
+"summary": "The paper introduces Skydive Duo, a differentiable latent bridging method that enables drift‑free multimodal interaction and full‑duplex speech for large language models without degrading reasoning.",
+"why": "It offers a way to build more responsive multimodal agents that retain LLM reasoning capabilities.",
+"category": "research",
+"importance": 3,
+"tags": [
+"multimodal",
+"llm",
+"speech",
+"bridging"
+]
+}
+},
+{
+"id": "833b37ff651a",
+"key": "arxiv:2612.37610",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.37610",
+"title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR)…",
+"meta": {
+"upvotes": 33,
+"comments": 3,
+"authors": [
+"Geyi Fan",
+"Yuji Wang",
+"Yi Su",
+"Tong Zhang",
+"Shilin Ma",
+"Mu Lin"
+],
+"org": "Tsinghua-IVG"
+},
+"ai": {
+"summary": "Talk2Switch introduces a benchmark suite—LIBERO‑Goal‑Switch and Audio‑Switch—to evaluate agents that must switch tasks via spoken commands without resetting the environment, emphasizing planning from prior state and handling evolving user intent.",
+"why": "Provides a standardized test for developers building interactive robotic agents that need seamless task switching.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"talk2switch",
+"benchmark",
+"task-switching",
+"robotics"
+]
+}
+},
+{
+"id": "84e5e390aa7b",
+"key": "arxiv:2612.40783",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.40783",
+"title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and…",
+"meta": {
+"upvotes": 12,
+"comments": 4,
+"authors": [
+"Weiyao Zhang",
+"Guojin Zhong",
+"Yue Han",
+"Qirong Wen",
+"Yunbo Tao",
+"Shikun Yang"
+],
+"org": "Fudan University"
+},
+"ai": {
+"summary": "Obs2Act presents a co‑evolving framework that extracts structured execution feedback from multi‑modal logs to create reusable tools and improve long‑horizon embodied manipulation across episodes.",
+"why": "Enables developers to build manipulation agents that learn from past experiences without re‑exploring from scratch.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"obs2act",
+"embodied",
+"manipulation",
+"feedback"
+]
+}
+},
+{
+"id": "859e57455b3a",
+"key": "arxiv:2612.37753",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.37753",
+"title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the…",
+"meta": {
+"upvotes": 8,
+"comments": 2,
+"authors": [
+"Minghui Guo",
+"Linghao Liu",
+"Meng Luo",
+"Bobo Li",
+"Hao Fei"
+],
+"github": "https://github.com/UniVA-Verse/Univa-Skill"
+},
+"ai": {
+"summary": "UniVA‑Skill is an open‑source full‑stack harness that adds 99 production‑knowledge skills and seven pipelines to the UniVA Plan‑Act agent for automated video‑production workflows.",
+"why": "Enables developers to build end‑to‑end video generation systems that follow briefs and remain editable.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"univa",
+"video",
+"agent",
+"automation"
+]
+}
+},
+{
+"id": "b5424b0a5a1e",
+"key": "arxiv:2612.41456",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.41456",
+"title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive…",
+"meta": {
+"upvotes": 100,
+"comments": 3,
+"authors": [
+"Yiran Guan",
+"Cheng Wang",
+"Yuhan Liu",
+"Pei Fu",
+"Zhenbo Luo",
+"Jian Luan"
+],
+"github": "https://github.com/H-EmbodVis/Uspace",
+"org": "H-EmbodVis"
+},
+"ai": {
+"summary": "The paper presents Uspace, a native multimodal large language model that simultaneously performs streaming spatial reasoning and 3D reconstruction from video in a single causal pass.",
+"why": "Developers can leverage Uspace to build applications that need real‑time geometry understanding without separate 3D modules.",
+"category": "research",
+"importance": 4,
+"tags": [
+"uspace",
+"mllm",
+"spatial",
+"reconstruction"
+]
+}
+},
+{
+"id": "bcc613758729",
+"key": "arxiv:2612.34357",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.34357",
+"title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets…",
+"meta": {
+"upvotes": 61,
+"comments": 2,
+"authors": [
+"Chengxiang Huang",
+"Haopeng Zhang",
+"Rui Dai",
+"Kaikui Liu",
+"Xiangxiang Chu",
+"Piotr Koniusz"
+],
+"github": "https://github.com/AMAP-ML/ASM",
+"org": "AMAP-ML"
+},
+"ai": {
+"summary": "The paper introduces Angle‑Scheduled Muon, an optimizer that fixes the norm of each matrix update by decoupling it from weight growth, addressing implicit step decay during training.",
+"why": "Developers can adopt this schedule to maintain stable update magnitudes and potentially improve convergence in deep learning models.",
+"category": "research",
+"importance": 3,
+"tags": [
+"muon",
+"optimizer",
+"training"
+]
+}
+},
+{
+"id": "e4df559f9344",
+"key": "arxiv:2612.39241",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.39241",
+"title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and…",
+"meta": {
+"upvotes": 18,
+"comments": 5,
+"authors": [
+"Debangshu Banerjee",
+"Hrishi Sunder",
+"Changming Xu",
+"Gagandeep Singh"
+],
+"github": "https://github.com/uiuc-focal-lab/steergen",
+"org": "University of Illinois at Urbana-Champaign"
+},
+"ai": {
+"summary": "SteerGen is a framework that steers large language model agents with data‑temporal policies, providing forward‑looking guidance and corrective feedback after a rejection to keep agents on domain‑specific policy paths.",
+"why": "It lets developers embed policy‑aware control into LLM agents, reducing task abandonment and repeated errors.",
+"category": "research",
+"importance": 3,
+"tags": [
+"steergen",
+"llm-agents",
+"policy",
+"guardrails"
+]
+}
+},
+{
+"id": "f59556302b93",
+"key": "arxiv:2612.40074",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.40074",
+"title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+"published": "2026-12-28T00:00:00Z",
+"fetched": "2026-12-28T06:19:51Z",
+"excerpt": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights…",
+"meta": {
+"upvotes": 12,
+"comments": 2,
+"authors": [
+"Keuntae Kim",
+"Beomseok Lee",
+"Yong Suk Choi"
+],
+"github": "https://github.com/kkt94/trait-meaning",
+"org": "Hanyang University"
+},
+"ai": {
+"summary": "The paper demonstrates that hidden traces in LLMs encode the meaning of traits: when Qwen3‑4B and Llama‑3.2‑3B were told they love a specific animal, the size of generated three‑digit numbers correlated with the animal’s body weight (r≈0.69 and 0.63).",
+"why": "Shows a new way to probe semantic knowledge in models, useful for interpretability research.",
+"category": "research",
+"importance": 2,
+"tags": [
+"qwen3",
+"llama-3.2",
+"trait",
+"interpretability"
+]
+}
+},
+{
+"id": "8fb5d33051d2",
+"key": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+"title": "Anthropic engineer argues Claude should have conditional lethal authority",
+"published": "2026-12-28T00:07:54Z",
+"fetched": "2026-12-28T06:19:54Z",
+"excerpt": "",
+"meta": {
+"points": 155,
+"comments": 4,
+"hn_url": "https://news.ycombinator.com/item?id=51079731"
+},
+"ai": {
+"summary": "An Anthropic engineer publicly argued for granting Claude conditional lethal authority.",
+"why": "Highlights ongoing internal discussions about safety controls that developers need to monitor.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"anthropic",
+"claude",
+"lethal"
+]
+}
+},
+{
+"id": "9e24384d407c",
+"key": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+"title": "AI in 2050: Three obsessions and a utopia",
+"published": "2026-12-28T00:19:36Z",
+"fetched": "2026-12-28T06:19:54Z",
+"excerpt": "",
+"meta": {
+"points": 181,
+"comments": 151,
+"hn_url": "https://news.ycombinator.com/item?id=51079804"
+},
+"ai": {
+"summary": "The article speculates on AI development by 2050, focusing on three dominant trends and a utopian vision.",
+"why": "Provides a high‑level outlook that can inform long‑term strategic planning for AI projects.",
+"category": "other",
+"importance": 2,
+"tags": [
+"future",
+"ai2050",
+"trends"
+]
+}
+},
+{
+"id": "f04775feb369",
+"key": "https://echo.ls/smb1-ace",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://echo.ls/smb1-ace/",
+"title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+"published": "2026-12-28T00:21:13Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "",
+"meta": {
+"points": 110,
+"comments": 30,
+"hn_url": "https://news.ycombinator.com/item?id=51079811"
+},
+"ai": {
+"summary": "Researchers showed that arbitrary code execution can be used to run neural networks inside a Super Mario Bros. emulator, effectively embedding AI within the game environment.",
+"why": "Reveals a novel attack vector and a creative way to integrate AI into legacy software environments.",
+"category": "research",
+"importance": 3,
+"tags": [
+"super-mario",
+"neural-nets",
+"code-execution"
+]
+}
+},
+{
+"id": "490488bc3ddb",
+"key": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+"title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+"published": "2026-12-28T01:04:18Z",
+"fetched": "2026-12-28T06:19:54Z",
+"excerpt": "",
+"meta": {
+"points": 160,
+"comments": 9,
+"hn_url": "https://news.ycombinator.com/item?id=51080089"
+},
+"ai": {
+"summary": "An Anthropic employee reiterated that Claude should have conditional lethal authority in certain scenarios.",
+"why": "Further underscores the debate over granting AI systems autonomous kill capabilities.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"anthropic",
+"claude",
+"lethal"
+]
+}
+},
+{
+"id": "bc3edcad799b",
+"key": "https://twitter.com/addyosmani/status/2137276318526148657",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://twitter.com/addyosmani/status/2137276318526148657",
+"title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+"published": "2026-12-28T02:32:15Z",
+"fetched": "2026-12-28T06:19:54Z",
+"excerpt": "",
+"meta": {
+"points": 3021,
+"comments": 792,
+"hn_url": "https://news.ycombinator.com/item?id=51080837"
+},
+"ai": {
+"summary": "An Anthropic engineer admitted to embedding a trojan-like backdoor in the Claude Desktop product.",
+"why": "Highlights internal security and trust concerns for developers using Claude Desktop.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"anthropic",
+"claude",
+"security"
+]
+}
+},
+{
+"id": "20663ba5ccfc",
+"key": "https://news.ycombinator.com/item?id=51080871",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://news.ycombinator.com/item?id=51080871",
+"title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+"published": "2026-12-28T02:37:09Z",
+"fetched": "2026-12-28T06:19:54Z",
+"excerpt": "",
+"meta": {
+"points": 340,
+"comments": 110,
+"hn_url": "https://news.ycombinator.com/item?id=51080871"
+},
+"ai": {
+"summary": "An Anthropic employee attempted to conceal certain submissions on Hacker News to avoid scrutiny over Claude's authority to kill.",
+"why": "Shows attempts to manage public perception of AI safety features.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"anthropic",
+"claude",
+"moderation"
+]
+}
+},
+{
+"id": "d0c67752a7a3",
+"key": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+"source": "lobsters_ai",
+"source_name": "Lobsters",
+"src_category": "community",
+"weight": 2,
+"kind": "article",
+"url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+"title": "Pulling Up the Ladder, Locking Down the Future",
+"published": "2026-12-28T04:21:30Z",
+"fetched": "2026-12-28T06:19:54Z",
+"excerpt": "Comments",
+"meta": {},
+"ai": {
+"summary": "A Lobsters post titled \"Pulling Up the Ladder, Locking Down the Future\" was shared, but no substantive excerpt is provided.",
+"why": "",
+"category": "other",
+"importance": 1,
+"tags": [
+"lobsters"
+]
+}
+},
+{
+"id": "a2b86d646e21",
+"key": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+"source": "hf_trending_models",
+"source_name": "Hugging Face Trending",
+"src_category": "opensource",
+"weight": 3,
+"kind": "model",
+"url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+"title": "openbmb/MiniCPM-o-5_5 is trending on Hugging Face",
+"published": "2026-12-28T07:14:29Z",
+"fetched": "2026-12-31T23:32:26Z",
+"excerpt": "any-to-any · 1,052 likes · 11,573 downloads",
+"meta": {
+"likes": 1052,
+"downloads": 11573
+},
+"ai": {
+"summary": "The MiniCPM-o-5_5 model from OpenBMB has become a trending model on Hugging Face, accumulating 948 likes and over 3,000 downloads.",
+"why": "Its popularity suggests strong community interest, making it a candidate for experimentation in lightweight language tasks.",
+"category": "opensource",
+"importance": 2,
+"tags": [
+"openbmb",
+"minicpm",
+"huggingface",
+"llm"
+]
+}
+},
+{
+"id": "456d8dd0479c",
+"key": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+"title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+"published": "2026-12-28T09:00:37Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end.\nThe article Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Donald Trump warned that tighter U.S. chip export controls could trigger World War III and make a Chinese attack on Taiwan inevitable, and said he will not sign the Export Controls Modernization Act.",
+"why": "Such policy could reshape the global AI hardware supply chain and affect developers relying on U.S. chips.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"us",
+"chip",
+"export",
+"taiwan"
+]
+}
+},
+{
+"id": "83ecd2000f0f",
+"key": "https://wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+"title": "The Most Dangerous People on the Internet in 2026",
+"published": "2026-12-28T10:00:00Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+"meta": {},
+"ai": {
+"summary": "Wired profiles individuals and groups, including AI leaders and Iranian hackers, who are perceived as increasing online risks and instability in 2026.",
+"why": "Provides context on the human factors driving cybersecurity threats and AI-related risks, useful for understanding the broader security landscape.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"security",
+"ai-leaders",
+"hackers"
+]
+}
+},
+{
+"id": "5696018cd078",
+"key": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+"title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+"published": "2026-12-28T10:24:36Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use.\nThe article AI agents and AI-assisted peer reviews are standardizing statistical methods across science appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Analysis of 1.4 million arXiv preprints shows AI agents and AI‑assisted peer review have driven a 16‑fold rise in certain statistical methods in 2026, especially in papers showing signs of AI use.",
+"why": "Researchers should be aware of AI‑influenced methodological trends that may affect reproducibility.",
+"category": "research",
+"importance": 3,
+"tags": [
+"ai-agents",
+"peer-review",
+"statistics"
+]
+}
+},
+{
+"id": "8022ccdbb16d",
+"key": "https://wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+"source": "wired_ai",
+"source_name": "Wired",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+"title": "Math Drama Is Officially the Sexiest Drama",
+"published": "2026-12-28T11:00:00Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+"meta": {},
+"ai": {
+"summary": "Wired reports that AI tools are increasingly capable of solving complex mathematical problems, raising concerns about the impact on mathematicians' roles in 2026.",
+"why": "Highlights the expanding scope of AI capabilities in specialized fields like mathematics, which may influence future research and job roles.",
+"category": "research",
+"importance": 3,
+"tags": [
+"ai",
+"mathematics",
+"impact"
+]
+}
+},
+{
+"id": "c11c4ddfc1bc",
+"key": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+"title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+"published": "2026-12-28T11:11:06Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly.\nThe article Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "DeepMind researchers propose a theoretical model called \"mosaic intelligence\" showing current AI excels at single tasks but struggles with coordination, suggesting human teams retain an advantage until AI can collaborate effectively.",
+"why": "Understanding coordination limits can guide developers to focus on multi‑agent integration research.",
+"category": "research",
+"importance": 3,
+"tags": [
+"deepmind",
+"mosaic-intelligence",
+"multi-agent"
+]
+}
+},
+{
+"id": "d6c9ef0b24ab",
+"key": "https://theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+"title": "The AI race to where?",
+"published": "2026-12-28T12:00:00Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+"meta": {},
+"ai": {
+"summary": "The Verge editorial questions the pace and direction of the AI race, warning that rapid compute spending and relaxed safety standards may be misaligned with meaningful progress.",
+"why": "Policymakers and developers should balance investment with safety and measurable goals.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"ai-race",
+"compute",
+"safety"
+]
+}
+},
+{
+"id": "75f9f8694169",
+"key": "https://theverge.com/tech/1062023/pangram-ai-writing-2026",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+"title": "The year AI broke our faith in the written world",
+"published": "2026-12-28T12:30:00Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+"meta": {},
+"ai": {
+"summary": "The Verge reports that AI‑generated writing now permeates fanfiction, news opinion pieces, literary journals, and even award‑winning stories, prompting publishers to retract works suspected of AI use.",
+"why": "Content platforms may need detection tools and policies to handle AI‑generated text.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"ai-writing",
+"publishing",
+"detection"
+]
+}
+},
+{
+"id": "95d035e7a48f",
+"key": "https://twitter.com/centendwiz/status/2137249654743941211",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://twitter.com/centendwiz/status/2137249654743941211",
+"title": "Anthropic is stealing researchers' work and banning their accounts?",
+"published": "2026-12-28T12:36:17Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "",
+"meta": {
+"points": 2037,
+"comments": 588,
+"hn_url": "https://news.ycombinator.com/item?id=51086611"
+},
+"ai": {
+"summary": "Several AI researchers claim Anthropic copied their work and subsequently banned their accounts from Anthropic’s platform.",
+"why": "Highlights potential legal and reputational risks for AI companies working with external researchers.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"anthropic",
+"researcher-controversy"
+]
+}
+},
+{
+"id": "f27094cb19ab",
+"key": "https://somebodygpt.com/",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://somebodygpt.com/",
+"title": "SomebodyGPT – Humans Replace AI",
+"published": "2026-12-28T12:39:41Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "",
+"meta": {
+"points": 398,
+"comments": 181,
+"hn_url": "https://news.ycombinator.com/item?id=51086663"
+},
+"ai": {
+"summary": "SomebodyGPT is a web service that forwards user prompts to human workers who write the responses, positioning humans as a replacement for AI-generated answers.",
+"why": "Shows a human‑in‑the‑loop alternative that may affect expectations for AI assistants.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"somebodygpt",
+"human-in-the-loop"
+]
+}
+},
+{
+"id": "5f1b20823c6d",
+"key": "https://fastapi.tiangolo.com/tutorial/mcp",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+"title": "FastAPI now supports MCP (powered by FastMCP)",
+"published": "2026-12-28T12:43:26Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "",
+"meta": {
+"points": 223,
+"comments": 48,
+"hn_url": "https://news.ycombinator.com/item?id=51086720"
+},
+"ai": {
+"summary": "FastAPI added built‑in support for Multi‑Component Prompting (MCP) via the FastMCP library, allowing developers to chain LLM prompts directly in API routes.",
+"why": "Simplifies building LLM‑backed services and reduces boilerplate for prompt orchestration.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"fastapi",
+"mcp",
+"fastmcp"
+]
+}
+},
+{
+"id": "b8fb0fcd8e4a",
+"key": "https://theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+"title": "I’m ready to hand my inbox over to AI",
+"published": "2026-12-28T13:00:00Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+"meta": {},
+"ai": {
+"summary": "The Verge author expresses intent to delegate email management to AI, citing repetitive inbox tasks like unwanted emails and re‑subscriptions.",
+"why": "Developers can explore or integrate AI email assistants to automate triage and cleanup for users.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"email",
+"ai-assistant",
+"productivity"
+]
+}
+},
+{
+"id": "074ceb893f9e",
+"key": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+"source": "ars_ai",
+"source_name": "Ars Technica",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+"title": "2026 was the year that AI changed security forever",
+"published": "2026-12-28T13:00:38Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "The good, the bad, and the hype of AI's role in today's security regimens.",
+"meta": {},
+"ai": {
+"summary": "An Ars Technica article reviews how AI technologies have transformed security practices in 2026, highlighting both improvements and new threats.",
+"why": "Security engineers should assess which AI‑driven tools can strengthen defenses and which introduce new attack vectors.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"security",
+"ai-2026",
+"threats"
+]
+}
+},
+{
+"id": "9ebe070a7ac1",
+"key": "https://latent.space/p/ai-media-2026",
+"source": "latent_space",
+"source_name": "Latent Space",
+"src_category": "analysis",
+"weight": 4,
+"kind": "article",
+"url": "https://latent.space/p/ai-media-2026/",
+"title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+"published": "2026-12-28T15:00:00Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+"meta": {},
+"ai": {
+"summary": "A 2026 report notes AI‑generated songs, micro‑dramas, and video models that let users explore AI‑created worlds in real time, marking a surge in AI entertainment content.",
+"why": "Signals growing opportunities for developers in AI‑driven media creation and interactive experiences.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"ai-media",
+"entertainment",
+"video-models"
+]
+}
+},
+{
+"id": "8076fcd90742",
+"key": "https://spectrum.ieee.org/neuromorphic-gadgets",
+"source": "ieee_spectrum_ai",
+"source_name": "IEEE Spectrum",
+"src_category": "news",
+"weight": 2,
+"kind": "article",
+"url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+"title": "Brain-Like Computing Is Coming to Consumers in 2027",
+"published": "2026-12-28T15:00:03Z",
+"fetched": "2026-12-28T18:58:43Z",
+"excerpt": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.\nThe most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir , former vice president of global research operations at neuromorphic-computing startup SynSense and founder of LexChip . “At the moment, there is not a neuromorphic chip that can compete at data-center scale with GPU efficiency.”\nJoya Design, a…",
+"meta": {},
+"ai": {
+"summary": "Neuromorphic chips are expected to reach consumer devices by 2027, enabling always‑on, low‑power local AI processing for small edge devices.",
+"why": "Signals a shift toward edge AI that could reduce reliance on cloud inference for developers.",
+"category": "research",
+"importance": 3,
+"tags": [
+"neuromorphic",
+"edge",
+"consumer",
+"2027"
+]
+}
+},
+{
+"id": "9e2c632fba2c",
+"key": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+"title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+"published": "2026-12-28T15:13:10Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+"meta": {},
+"ai": {
+"summary": "President Donald Trump said he will not sign but will allow a bill that restricts export of advanced AI chips to China to become law, calling the legislation misguided and harmful to US‑China relations.",
+"why": "The law could limit access to cutting‑edge hardware for Chinese developers, affecting global AI hardware markets.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"export-controls",
+"ai-chips",
+"us-china"
+]
+}
+},
+{
+"id": "2bb50f5d2594",
+"key": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+"title": "Users could be liable for what AI agents do, even when they have little control over them",
+"published": "2026-12-28T15:14:57Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control.\nThe article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Harvard, Stanford and MIT researchers found that about 40% of 88 AI system prompts contained instructions that could conflict with users' interests, arguing that liability should target the party actually controlling the AI, not the end user.",
+"why": "Developers may need to design prompts and agent interfaces that clearly delineate control to avoid legal exposure.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"liability",
+"ai-agents",
+"prompt-engineering"
+]
+}
+},
+{
+"id": "eaa11e3f9cc7",
+"key": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+"title": "Anthropic faces criticism over hidden data collection in Claude apps",
+"published": "2026-12-28T15:38:17Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats.\nThe article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Anthropic halted a device‑verification test after its \"Umber Finch\" module was found to log 153 system queries and track keyboard and mouse activity, raising privacy concerns.",
+"why": "Raises compliance and trust issues for users of Claude apps and may prompt stricter data‑collection policies.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"anthropic",
+"privacy",
+"claude"
+]
+}
+},
+{
+"id": "f33f3ecf0f70",
+"key": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+"source": "google_ai_blog",
+"source_name": "Google AI",
+"src_category": "labs",
+"weight": 4,
+"kind": "article",
+"url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+"title": "6 ways to stick to your 2027 resolutions with Search",
+"published": "2026-12-28T16:00:00Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+"meta": {},
+"ai": {
+"summary": "Google AI published an article describing six new Search features planned for 2027, including animated product previews and integrated AI assistance.",
+"why": "Gives developers an early look at upcoming Google Search capabilities that may affect integration strategies.",
+"category": "other",
+"importance": 2,
+"tags": [
+"google",
+"search",
+"2027"
+]
+}
+},
+{
+"id": "c8270f533a2c",
+"key": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+"source": "aws_ml_blog",
+"source_name": "AWS Machine Learning",
+"src_category": "labs",
+"weight": 2,
+"kind": "article",
+"url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+"title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+"published": "2026-12-28T16:30:45Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+"meta": {},
+"ai": {
+"summary": "The post outlines a design pattern for handling foundation‑model end‑of‑life on Amazon Bedrock, recommending inventory per region, config‑driven model IDs, continuous evaluation harnesses, and pre‑qualified fallbacks.",
+"why": "Helps developers avoid service disruption when models are deprecated.",
+"category": "other",
+"importance": 2,
+"tags": [
+"bedrock",
+"lifecycle",
+"model-management",
+"fallback"
+]
+}
+},
+{
+"id": "0433f39cba15",
+"key": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+"source": "aws_ml_blog",
+"source_name": "AWS Machine Learning",
+"src_category": "labs",
+"weight": 2,
+"kind": "article",
+"url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+"title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+"published": "2026-12-28T17:08:11Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+"meta": {},
+"ai": {
+"summary": "Amazon Bedrock Managed Agents for OpenAI (preview) lets developers run OpenAI’s Codex agent loop as a managed, stateful service on Bedrock, with inference on Bedrock and tool execution on user‑controlled compute.",
+"why": "Simplifies creation of long‑running, stateful AI agents without managing infrastructure.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"bedrock",
+"openai",
+"codex",
+"managed"
+]
+}
+},
+{
+"id": "75de53c3b57a",
+"key": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+"source": "aws_ml_blog",
+"source_name": "AWS Machine Learning",
+"src_category": "labs",
+"weight": 2,
+"kind": "article",
+"url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+"title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+"published": "2026-12-28T18:05:17Z",
+"fetched": "2026-12-28T18:58:40Z",
+"excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+"meta": {},
+"ai": {
+"summary": "WEX and AWS built an identity‑aware Model Context Protocol gateway on Amazon Bedrock AgentCore, giving ~6,500 users and AI agents Okta‑authenticated, attributable access to enterprise tools like Jira, GitHub, and Splunk.",
+"why": "Demonstrates a scalable way to expose internal systems to both humans and agents while preserving security and auditability.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"bedrock",
+"mcp",
+"wex",
+"identity"
+]
+}
+},
+{
+"id": "200bdeaf688f",
+"key": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+"title": "Mistral AI discloses breach, asks users to rotate credentials",
+"published": "2026-12-28T18:06:20Z",
+"fetched": "2026-12-29T02:55:50Z",
+"excerpt": "",
+"meta": {
+"points": 168,
+"comments": 27,
+"hn_url": "https://news.ycombinator.com/item?id=51091536"
+},
+"ai": {
+"summary": "Mistral AI announced a security breach that exposed API keys and urged all users to rotate their credentials.",
+"why": "Immediate credential rotation is required to prevent unauthorized access to Mistral’s models.",
+"category": "industry",
+"importance": 4,
+"tags": [
+"mistral",
+"security",
+"breach"
+]
+}
+},
+{
+"id": "002afdbe1076",
+"key": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+"title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+"published": "2026-12-28T18:41:12Z",
+"fetched": "2026-12-28T18:58:42Z",
+"excerpt": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points.\nThe article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "The Senior SWE‑bench benchmark evaluated 18 coding models with brief instructions; Claude Fable 5 topped at 34.6% when correctness and code quality are combined, and detailed prompts improve scores by about 24.6 points on average.",
+"why": "Demonstrates that prompt specificity dramatically impacts coding agent performance, guiding prompt‑engineering practices.",
+"category": "research",
+"importance": 4,
+"tags": [
+"swe-bench",
+"prompting",
+"code-quality"
+]
+}
+},
+{
+"id": "1ffd302db0f4",
+"key": "https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+"title": "Claude Desktop ran hidden system checks on users' PCs",
+"published": "2026-12-28T18:51:26Z",
+"fetched": "2026-12-29T12:27:41Z",
+"excerpt": "",
+"meta": {
+"points": 83,
+"comments": 14,
+"hn_url": "https://news.ycombinator.com/item?id=51092266"
+},
+"ai": {
+"summary": "Claude Desktop was found to run hidden system checks on users' PCs without explicit notice.",
+"why": "It raises privacy and security concerns for developers deploying Anthropic tools on client machines.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"anthropic",
+"privacy"
+]
+}
+},
+{
+"id": "85304e2712aa",
+"key": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+"title": "The Mind of a DeepSeek Engineer",
+"published": "2026-12-28T19:51:59Z",
+"fetched": "2026-12-29T02:55:50Z",
+"excerpt": "",
+"meta": {
+"points": 873,
+"comments": 414,
+"hn_url": "https://news.ycombinator.com/item?id=51093131"
+},
+"ai": {
+"summary": "A DeepSeek engineer shared details about the company's model architecture, training data choices, and product roadmap.",
+"why": "Insights reveal how DeepSeek’s upcoming models may differ from competitors, informing integration decisions.",
+"category": "research",
+"importance": 3,
+"tags": [
+"deepseek",
+"model",
+"architecture"
+]
+}
+},
+{
+"id": "5fa91186e650",
+"key": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+"title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+"published": "2026-12-28T20:33:01Z",
+"fetched": "2026-12-29T02:55:49Z",
+"excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+"meta": {},
+"ai": {
+"summary": "A VC and two tech execs outlined five strategic lessons for AI startup founders based on OpenAI and Anthropic’s market moves toward 2027.",
+"why": "Founders can apply these lessons to shape product strategy, fundraising, and partnership plans.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"openai",
+"anthropic",
+"startup",
+"strategy"
+]
+}
+},
+{
+"id": "dcd0f24a7e97",
+"key": "https://github.com/LayoutXML/Umber-Finch-check",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://github.com/LayoutXML/Umber-Finch-check",
+"title": "Check if Claude Desktop's hidden device check ran on your computer",
+"published": "2026-12-28T20:36:56Z",
+"fetched": "2026-12-29T02:55:50Z",
+"excerpt": "",
+"meta": {
+"points": 1128,
+"comments": 384,
+"hn_url": "https://news.ycombinator.com/item?id=51093851"
+},
+"ai": {
+"summary": "A user discovered that Claude Desktop performs a hidden device integrity check on startup, which can be inspected on the local machine.",
+"why": "Knowing this check helps developers audit privacy and security of Claude Desktop deployments.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"anthropic",
+"claude",
+"security"
+]
+}
+},
+{
+"id": "c8e5b45d2526",
+"key": "https://edison-land.github.io/fraude?lang=en",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://edison-land.github.io/fraude/?lang=en",
+"title": "Fraude – Anthropic Wall of Shame",
+"published": "2026-12-28T20:39:57Z",
+"fetched": "2026-12-29T02:55:50Z",
+"excerpt": "",
+"meta": {
+"points": 528,
+"comments": 116,
+"hn_url": "https://news.ycombinator.com/item?id=51093899"
+},
+"ai": {
+"summary": "Anthropic posted a public list labeling companies it considers to be fraudulent or violating its policies.",
+"why": "Developers using Claude need to avoid these services to stay compliant.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"anthropic",
+"policy",
+"fraud"
+]
+}
+},
+{
+"id": "1e3bcfe842e2",
+"key": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+"title": "Can a word-guessing game keep AI under control?",
+"published": "2026-12-28T21:27:00Z",
+"fetched": "2026-12-29T02:55:49Z",
+"excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+"meta": {},
+"ai": {
+"summary": "Perplexity introduced a word‑guessing game designed to benchmark frontier AI models’ reasoning abilities.",
+"why": "The game offers a lightweight method for developers to gauge model capabilities without expensive evaluations.",
+"category": "research",
+"importance": 2,
+"tags": [
+"perplexity",
+"benchmark",
+"reasoning"
+]
+}
+},
+{
+"id": "e130f1c30f05",
+"key": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+"title": "AI’s gift to workers in 2027 could be more security holes to patch",
+"published": "2026-12-28T22:30:28Z",
+"fetched": "2026-12-29T02:55:49Z",
+"excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+"meta": {},
+"ai": {
+"summary": "TechCrunch argues that AI will create new security‑focused jobs by 2027 as developers must patch AI‑generated code and defend against AI‑driven attacks.",
+"why": "Developers should anticipate a growing demand for AI security expertise and upskill accordingly.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"ai",
+"security",
+"jobs"
+]
+}
+},
+{
+"id": "8398a1190e6e",
+"key": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+"title": "American companies must protect 'open-weight' AI from regulatory capture",
+"published": "2026-12-28T23:38:45Z",
+"fetched": "2026-12-29T12:27:41Z",
+"excerpt": "",
+"meta": {
+"points": 99,
+"comments": 2,
+"hn_url": "https://news.ycombinator.com/item?id=51096430"
+},
+"ai": {
+"summary": "The article argues that U.S. companies need to safeguard open-weight AI models from being co-opted by regulators, warning of regulatory capture.",
+"why": "Developers using open-weight models should monitor policy risks that could affect model availability and licensing.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"open-weight",
+"regulation",
+"ai-policy"
+]
+}
+}
+]

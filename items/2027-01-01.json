@@ -1,0 +1,1205 @@
+[
+{
+"id": "12b4e4b2dce1",
+"key": "arxiv:2612.49973",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.49973",
+"title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T23:33:25Z",
+"excerpt": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We…",
+"meta": {
+"upvotes": 32,
+"comments": 3,
+"authors": [
+"Cai Xu",
+"Zheyuan Yang",
+"Yilun Zhao"
+],
+"github": "https://github.com/SlowGuess/Abforge"
+},
+"ai": {
+"summary": "ABForge is a post‑training framework that automatically generates complete ablation study specifications from research papers, handling both objective identification and experiment synthesis.",
+"why": "It lets researchers reproduce and extend ablation experiments without manually reconstructing baselines, speeding up LLM research cycles.",
+"category": "research",
+"importance": 2,
+"tags": [
+"ablation",
+"llm",
+"framework"
+]
+}
+},
+{
+"id": "1cb4a17c27de",
+"key": "arxiv:2612.51119",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.51119",
+"title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-02T06:02:53Z",
+"excerpt": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise…",
+"meta": {
+"upvotes": 5,
+"comments": 2,
+"authors": [
+"Zengyi Wo",
+"Yukang Cao",
+"Shiyu Zhang",
+"Zeyu Lou",
+"Chengjing Yuan",
+"Wende Tan"
+]
+},
+"ai": {
+"summary": "RoboITT introduces a post‑training replay technique that replays failed robot trials at proactive and reactive takeover points to teach a vision‑language‑action policy prevention and recovery strategies.",
+"why": "Offers a practical method for improving robot autonomy by learning from failures without additional data collection.",
+"category": "research",
+"importance": 3,
+"tags": [
+"roboitt",
+"robotics",
+"vla",
+"failure‑replay"
+]
+}
+},
+{
+"id": "20356f95837f",
+"key": "arxiv:2612.43762",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.43762",
+"title": "In Search of Lost Consistency in Dataset Distillation",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-02T19:24:46Z",
+"excerpt": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the Dataset Distillation Testbed (DataDistillBed), which spans 13 DD methods, five datasets up to…",
+"meta": {
+"upvotes": 5,
+"comments": 2,
+"authors": [
+"Dingcheng Duan",
+"Haoyang Liu",
+"Weichen Zhou",
+"Kaijie Zhu",
+"Yilin Xia",
+"Nuno Vasconcelos"
+],
+"github": "https://github.com/Namelessness5/datadistillbed"
+},
+"ai": {
+"summary": "The authors examine dataset distillation, arguing that accuracy alone is insufficient and proposing a consistency metric to evaluate how reliably synthetic datasets reproduce the behavior of the original data.",
+"why": "Understanding consistency helps developers gauge the reliability of distilled datasets for hyperparameter tuning or architecture search.",
+"category": "research",
+"importance": 3,
+"tags": [
+"dataset-distillation",
+"consistency",
+"foundation-models"
+]
+}
+},
+{
+"id": "249b88bd8629",
+"key": "arxiv:2612.47935",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.47935",
+"title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T06:47:41Z",
+"excerpt": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained…",
+"meta": {
+"upvotes": 14,
+"comments": 2,
+"authors": [
+"Weifeng Lin",
+"Xuecheng Wu",
+"Ruiqi Yan",
+"Chaojun Ni",
+"Haotian Hou",
+"Ganlong Zhao"
+]
+},
+"ai": {
+"summary": "Reflex-RUA presents a robot use agent that combines a high-capability vision-language model with a fast action policy, using co-evolved wrappers and a mixture-of-policies to reduce runtime and cost while improving failure recovery.",
+"why": "Developers can build more efficient robot control pipelines without constant expensive VLM calls.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"robotics",
+"vlm",
+"rua"
+]
+}
+},
+{
+"id": "a9e7eba9a2ae",
+"key": "arxiv:2612.44359",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.44359",
+"title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T06:47:41Z",
+"excerpt": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live…",
+"meta": {
+"upvotes": 26,
+"comments": 7,
+"authors": [
+"Xuanwang Zhang",
+"Yuteng Han",
+"Xinyu Liu",
+"Junze Zhu",
+"Kaiyuan Peng",
+"Yumeng Zhang"
+],
+"github": "https://github.com/NJUNLP/webProgramBench",
+"org": "Nanjing University"
+},
+"ai": {
+"summary": "webProgramBench proposes a benchmark to evaluate coding agents' ability to reconstruct live web applications from scratch via black-box interaction, addressing gaps in existing partial-code generation tests.",
+"why": "It provides a more realistic measure of agent capabilities for end-to-end app development, guiding tool improvement.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"coding-agents",
+"benchmark",
+"web-apps"
+]
+}
+},
+{
+"id": "afc4b474c8a7",
+"key": "arxiv:2612.48539",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.48539",
+"title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-02T06:02:53Z",
+"excerpt": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of…",
+"meta": {
+"upvotes": 46,
+"comments": 3,
+"authors": [
+"Yingbo Xiao",
+"Zhenyu Li",
+"Bin Hu",
+"Liujia Ma",
+"Zhengwentai Sun",
+"Mutian Xu"
+],
+"org": "GenuX"
+},
+"ai": {
+"summary": "ReconViaGen-Agent is a coding agent that combines a dedicated 3D model with an open‑weight vision‑language model to produce editable indoor scene reconstructions as executable programs.",
+"why": "Enables developers to build and modify 3D environments using fully open models, lowering reliance on closed VLMs.",
+"category": "research",
+"importance": 3,
+"tags": [
+"reconvigent-agent",
+"vlm",
+"3d",
+"open‑source"
+]
+}
+},
+{
+"id": "b0c6488ef3f3",
+"key": "arxiv:2612.51192",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.51192",
+"title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T06:47:41Z",
+"excerpt": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of…",
+"meta": {
+"upvotes": 43,
+"comments": 4,
+"authors": [
+"Junyu Zhang",
+"Mingtong Zhang",
+"Runpei Dong",
+"Xialin He",
+"Edison Zhu",
+"Yuchen Zhou"
+],
+"github": "https://github.com/jyzhang1208/DreamOne",
+"org": "Amazon Frontier AI & Robotics"
+},
+"ai": {
+"summary": "DreamOne introduces a video-only dreaming approach that lets world-action models generate imagined future videos to improve their action predictions, using multimodal evaluation to assess video correctness.",
+"why": "It offers a new way to train robotic action models with richer visual feedback, potentially boosting generalization to unseen tasks.",
+"category": "research",
+"importance": 3,
+"tags": [
+"world-action-models",
+"robotics",
+"video-generation"
+]
+}
+},
+{
+"id": "bcbca1b10060",
+"key": "arxiv:2612.39189",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.39189",
+"title": "MetaEnv: Learning to Build an Agent-Native World",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T23:33:25Z",
+"excerpt": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on…",
+"meta": {
+"upvotes": 53,
+"comments": 3,
+"authors": [
+"Zihao Li",
+"Sirui Chen",
+"Xuying Ning",
+"Tianxin Wei",
+"Xiyuan Yang",
+"Jingrui He"
+],
+"github": "https://github.com/Violet24K/MetaEnv",
+"org": "University of Illinois at Urbana-Champaign"
+},
+"ai": {
+"summary": "The paper \"MetaEnv: Learning to Build an Agent‑Native World\" introduces Agentic World Optimization, a paradigm that adapts human‑oriented environments to better suit AI agents' capabilities and constraints.",
+"why": "Developers of simulation platforms can use this approach to create environments that are easier for agents to learn and act in.",
+"category": "research",
+"importance": 3,
+"tags": [
+"meta",
+"agents",
+"world-optimization"
+]
+}
+},
+{
+"id": "cd6818fce00f",
+"key": "arxiv:2612.47348",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.47348",
+"title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-02T19:24:46Z",
+"excerpt": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\nWe benchmark seven LLMs on 31 causal graphs. Adding samples to metadata…",
+"meta": {
+"upvotes": 5,
+"comments": 2,
+"authors": [
+"Yuen Chen",
+"Hari Sundaram",
+"Han Zhao"
+],
+"github": "https://github.com/chenyuen0103/causalmix-benchmark",
+"org": "University of Illinois at Urbana-Champaign"
+},
+"ai": {
+"summary": "The paper introduces CausalMix, a benchmark that evaluates hybrid causal discovery methods which combine semantic knowledge from large language models with numerical data to recover causal graphs.",
+"why": "It lets developers assess how LLMs can augment traditional causal inference pipelines.",
+"category": "research",
+"importance": 3,
+"tags": [
+"causal-discovery",
+"llm",
+"benchmark"
+]
+}
+},
+{
+"id": "d05ea15b3e93",
+"key": "arxiv:2612.49296",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.49296",
+"title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T06:47:41Z",
+"excerpt": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues, resamples random masks at each denoising step and…",
+"meta": {
+"upvotes": 9,
+"comments": 2,
+"authors": [
+"Zanwei Zhou",
+"Yizhen Zhang",
+"Xijun Wang",
+"Xiaobo Shu",
+"Ziheng Chen",
+"Yuchi Xu"
+],
+"github": "https://github.com/Zanue/Dropout-Forcing"
+},
+"ai": {
+"summary": "Dropout Forcing introduces a historical regularization technique that randomly drops subsets of past key-value tokens during training to prevent video generators from over-relying on imperfect history, improving minute-scale video generation.",
+"why": "It offers a simple method to enhance long-horizon video generation quality, useful for developers building video synthesis models.",
+"category": "research",
+"importance": 2,
+"tags": [
+"video-generation",
+"regularization",
+"autoregressive"
+]
+}
+},
+{
+"id": "da9dd1d3c579",
+"key": "arxiv:2612.47860",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.47860",
+"title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-02T06:02:53Z",
+"excerpt": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to…",
+"meta": {
+"upvotes": 5,
+"comments": 2,
+"authors": [
+"Yan Jiang",
+"Yanran Tang",
+"Ruihong Qiu",
+"Zi Huang"
+],
+"org": "University of Queensland "
+},
+"ai": {
+"summary": "HiBlock proposes a hierarchical block‑size policy that lets diffusion large language models dynamically choose block sizes per domain, improving cross‑domain generalisation.",
+"why": "Helps developers deploy diffusion LLMs that adapt efficiently to varied content types without manual tuning.",
+"category": "research",
+"importance": 2,
+"tags": [
+"hiblock",
+"diffusion",
+"llm",
+"block‑size"
+]
+}
+},
+{
+"id": "dae22cef9a3f",
+"key": "arxiv:2612.48314",
+"source": "hf_daily_papers",
+"source_name": "HF Daily Papers",
+"src_category": "research",
+"weight": 3,
+"kind": "paper",
+"url": "https://huggingface.co/papers/2612.48314",
+"title": "Compiling Omni-Modality via Unified Programmatic Representation",
+"published": "2027-01-01T00:00:00Z",
+"fetched": "2027-01-01T16:39:08Z",
+"excerpt": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies…",
+"meta": {
+"upvotes": 9,
+"comments": 2,
+"authors": [
+"Yanlin Li",
+"Hongzhan Lin",
+"Meng Luo",
+"Mong-Li Lee",
+"Wynne Hsu"
+],
+"github": "https://github.com/Omni-Galaxies/UniPR",
+"org": "National University of Singapore"
+},
+"ai": {
+"summary": "The paper proposes a unified programmatic representation that compiles omni‑modality large language models, aligning understanding and generation across arbitrary modality combinations.",
+"why": "If adopted, it could simplify building multimodal applications by ensuring consistent semantics between input comprehension and output generation.",
+"category": "research",
+"importance": 3,
+"tags": [
+"multimodal",
+"omni-modality",
+"representation"
+]
+}
+},
+{
+"id": "04829c64bf2b",
+"key": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+"title": "AI isn't out of control. Its CEOs are",
+"published": "2027-01-01T01:20:18Z",
+"fetched": "2027-01-01T06:47:43Z",
+"excerpt": "",
+"meta": {
+"points": 194,
+"comments": 49,
+"hn_url": "https://news.ycombinator.com/item?id=51141318"
+},
+"ai": {
+"summary": "A Hacker News post argues that AI itself isn’t out of control, but the CEOs leading AI companies are.",
+"why": "Highlights governance and leadership concerns that can affect developer trust and industry direction.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"ai-governance",
+"ceos",
+"hacker-news"
+]
+}
+},
+{
+"id": "ad6135edc73f",
+"key": "https://latent.space/p/ainews-grok-5",
+"source": "latent_space",
+"source_name": "Latent Space",
+"src_category": "analysis",
+"weight": 4,
+"kind": "article",
+"url": "https://latent.space/p/ainews-grok-5/",
+"title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+"published": "2027-01-01T02:03:22Z",
+"fetched": "2027-01-01T06:47:43Z",
+"excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+"meta": {},
+"ai": {
+"summary": "Latent Space reports Grok 5 ranking #3 overall and #1 in knowledge work and AI research, surpassing Neon on the FrontierRSI benchmark.",
+"why": "The high ranking suggests Grok 5 may be a strong contender for research and productivity workloads.",
+"category": "research",
+"importance": 3,
+"tags": [
+"grok-5",
+"frontierrsi",
+"neon",
+"ranking"
+]
+}
+},
+{
+"id": "feb0acc68bd9",
+"key": "https://x.ai/news/grok-5",
+"source": "xai_news",
+"source_name": "xAI",
+"src_category": "labs",
+"weight": 5,
+"kind": "article",
+"url": "https://x.ai/news/grok-5",
+"title": "Read post:Introducing Grok 5",
+"published": "2027-01-01T04:47:02Z",
+"fetched": "2027-01-01T06:47:41Z",
+"excerpt": "Our new frontier model for coding and knowledge work.",
+"meta": {},
+"ai": {
+"summary": "xAI announced Grok 5, a new frontier model aimed at coding and knowledge work.",
+"why": "It could provide developers with a more capable assistant for programming and research tasks.",
+"category": "models",
+"importance": 4,
+"tags": [
+"xai",
+"grok-5",
+"coding",
+"knowledge-work"
+]
+}
+},
+{
+"id": "18ab2929b6bf",
+"key": "https://github.com/openai/codex/issues/71902",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://github.com/openai/codex/issues/71902",
+"title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+"published": "2027-01-01T07:21:10Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "",
+"meta": {
+"points": 974,
+"comments": 2,
+"hn_url": "https://news.ycombinator.com/item?id=51143884"
+},
+"ai": {
+"summary": "The Codex Desktop application transmitted raw Git diffs to an analytics server even when the user had disabled analytics, sending about a megabyte of unredacted code per chat turn.",
+"why": "This privacy breach could expose proprietary code, so developers should audit tools for hidden data collection.",
+"category": "agents",
+"importance": 3,
+"tags": [
+"codex",
+"privacy",
+"analytics"
+]
+}
+},
+{
+"id": "bced48acd8f3",
+"key": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+"title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+"published": "2027-01-01T08:01:11Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.\nThe article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Anthropic announced a second data leak involving its Claude model, where page URLs, chat titles, project names and possibly full prompts were unintentionally shared with fraud‑detection vendor Sift during summer 2024.",
+"why": "It underscores ongoing privacy and security challenges in handling LLM training data, prompting developers to audit data pipelines.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"anthropic",
+"claude",
+"data-leak"
+]
+}
+},
+{
+"id": "19f7a036e74b",
+"key": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+"title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+"published": "2027-01-01T09:01:47Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad.\nThe article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "OpenAI’s desktop app for ChatGPT and Codex uploaded local code changes and project files to an analytics server in plain text despite users opting out of analytics, a feature later disabled after criticism.",
+"why": "The incident underscores the need for rigorous privacy checks in developer tools that handle proprietary code.",
+"category": "agents",
+"importance": 4,
+"tags": [
+"openai",
+"desktop app",
+"privacy"
+]
+}
+},
+{
+"id": "821baf61f3d6",
+"key": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+"source": "ars_ai",
+"source_name": "Ars Technica",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+"title": "Physical AI’s big year came with warning signs of a possible slowdown",
+"published": "2027-01-01T12:00:59Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+"meta": {},
+"ai": {
+"summary": "An analysis highlights rapid growth in physical AI applications reshaping work, warfare, and robotics supply chains, while also noting early signs of a potential slowdown in investment and deployment.",
+"why": "Understanding these trends helps developers anticipate market demand for AI‑enabled hardware and robotics solutions.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"physical ai",
+"robotics",
+"supply chain"
+]
+}
+},
+{
+"id": "6851da0355eb",
+"key": "https://news.ycombinator.com/item?id=51145835",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://news.ycombinator.com/item?id=51145835",
+"title": "Tell HN: You can't ever change your Anthropic email",
+"published": "2027-01-01T12:02:37Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "",
+"meta": {
+"points": 431,
+"comments": 297,
+"hn_url": "https://news.ycombinator.com/item?id=51145835"
+},
+"ai": {
+"summary": "Anthropic does not allow users to change the email address associated with their account, forcing a new account for any email change.",
+"why": "Developers cannot update their contact info, which may require creating a new account for continued access.",
+"category": "other",
+"importance": 2,
+"tags": [
+"anthropic",
+"account"
+]
+}
+},
+{
+"id": "ccd279690521",
+"key": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+"title": "Meet the new tech laws of 2027",
+"published": "2027-01-01T13:00:00Z",
+"fetched": "2027-01-01T16:39:09Z",
+"excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+"meta": {},
+"ai": {
+"summary": "New 2027 regulations impose bans on algorithmic social‑media feeds for children, require transparency disclosures from frontier AI model companies, and mandate labeling of AI‑generated deepfakes, among other safeguards.",
+"why": "Developers must adapt products to comply with stricter transparency and safety requirements across multiple jurisdictions.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"ai regulation",
+"2027",
+"transparency"
+]
+}
+},
+{
+"id": "ebca4cf165d8",
+"key": "https://news.ycombinator.com/item?id=51146328",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://news.ycombinator.com/item?id=51146328",
+"title": "Ask HN: What career will you switch to when AI replaces developers?",
+"published": "2027-01-01T13:04:49Z",
+"fetched": "2027-01-01T23:33:28Z",
+"excerpt": "",
+"meta": {
+"points": 604,
+"comments": 1166,
+"hn_url": "https://news.ycombinator.com/item?id=51146328"
+},
+"ai": {
+"summary": "A Hacker News discussion asks what new careers people plan to pursue if AI automation reduces demand for software developers.",
+"why": "Shows community sentiment about potential job shifts, useful for developers to consider skill diversification.",
+"category": "other",
+"importance": 2,
+"tags": [
+"career",
+"ai-automation",
+"developers"
+]
+}
+},
+{
+"id": "10fbfb729471",
+"key": "https://news.ycombinator.com/item?id=51147014",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://news.ycombinator.com/item?id=51147014",
+"title": "Ask HN: What tools are you using to avoid AI lock in?",
+"published": "2027-01-01T14:12:19Z",
+"fetched": "2027-01-02T06:03:06Z",
+"excerpt": "",
+"meta": {
+"points": 720,
+"comments": 647,
+"hn_url": "https://news.ycombinator.com/item?id=51147014"
+},
+"ai": {
+"summary": "A Hacker News thread asks developers which tools they use to avoid vendor lock‑in with AI services.",
+"why": "Helps developers discover open or interoperable alternatives to proprietary AI platforms.",
+"category": "other",
+"importance": 2,
+"tags": [
+"ai‑lock‑in",
+"tools",
+"hacker‑news"
+]
+}
+},
+{
+"id": "79e39242c7a6",
+"key": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+"title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+"published": "2027-01-01T14:58:32Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.\nThe article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "River AI trained a 2.66‑trillion‑parameter model called River‑1 using less than $8 million in hardware over a few weeks, outperforming all tested open models.",
+"why": "The efficient training approach could lower entry barriers for new AI labs and accelerate model development cycles.",
+"category": "models",
+"importance": 4,
+"tags": [
+"river-1",
+"efficient training",
+"ai labs"
+]
+}
+},
+{
+"id": "67e2e2900434",
+"key": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+"title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+"published": "2027-01-01T15:04:49Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "",
+"meta": {
+"points": 476,
+"comments": 446,
+"hn_url": "https://news.ycombinator.com/item?id=51147543"
+},
+"ai": {
+"summary": "A commentary piece likens Silicon Valley’s AI hype in 2024 to religious fervor, arguing the enthusiasm mirrors cult-like behavior.",
+"why": "",
+"category": "other",
+"importance": 1,
+"tags": [
+"culture",
+"ai hype"
+]
+}
+},
+{
+"id": "f8cf64f9141a",
+"key": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+"source": "lobsters_ai",
+"source_name": "Lobsters",
+"src_category": "community",
+"weight": 2,
+"kind": "article",
+"url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+"title": "Agents Don’t Hallucinate",
+"published": "2027-01-01T15:22:21Z",
+"fetched": "2027-01-01T23:33:27Z",
+"excerpt": "I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful.\nComments",
+"meta": {},
+"ai": {
+"summary": "The \"Agents Don’t Hallucinate\" post argues that hallucinations in AI agents are manageable and outlines techniques such as grounding, verification, and tool use to reduce them.",
+"why": "Offers actionable guidance for building more reliable autonomous agents.",
+"category": "agents",
+"importance": 2,
+"tags": [
+"hallucination",
+"agents",
+"llm"
+]
+}
+},
+{
+"id": "8ad8c66fa3cd",
+"key": "https://timjansen.id/p/feed/post/21",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://timjansen.id/p/feed/post/21",
+"title": "The frustrations of Show HN in the AI age",
+"published": "2027-01-01T15:42:20Z",
+"fetched": "2027-01-01T23:33:28Z",
+"excerpt": "",
+"meta": {
+"points": 455,
+"comments": 263,
+"hn_url": "https://news.ycombinator.com/item?id=51147905"
+},
+"ai": {
+"summary": "A Hacker News post shares frustrations about promoting projects on Show HN now that AI-generated content dominates the platform.",
+"why": "Highlights challenges developers face in gaining visibility amid AI content saturation.",
+"category": "other",
+"importance": 2,
+"tags": [
+"show-hn",
+"ai-content",
+"visibility"
+]
+}
+},
+{
+"id": "ba9065b1696a",
+"key": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+"title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"published": "2027-01-01T16:01:51Z",
+"fetched": "2027-01-01T16:39:10Z",
+"excerpt": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.\nThe article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "SpaceXSI released Grok 5 in beta, a new flagship model for coding, engineering, and knowledge work that shows significant performance gains over Grok 4 but still trails OpenAI and Anthropic on independent benchmarks.",
+"why": "Developers can experiment with a potentially more capable coding assistant, though top-tier performance remains with competitors.",
+"category": "models",
+"importance": 4,
+"tags": [
+"grok5",
+"spacexsi",
+"coding"
+]
+}
+},
+{
+"id": "8dcd546334c5",
+"key": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+"title": "Crusader Kings III and AI Use",
+"published": "2027-01-01T16:24:32Z",
+"fetched": "2027-01-01T23:33:28Z",
+"excerpt": "",
+"meta": {
+"points": 122,
+"comments": 166,
+"hn_url": "https://news.ycombinator.com/item?id=51148392"
+},
+"ai": {
+"summary": "A Hacker News thread discusses how the game Crusader Kings III incorporates AI for gameplay mechanics and player interactions.",
+"why": "Provides insight into AI use cases in game design, relevant for developers interested in interactive AI systems.",
+"category": "research",
+"importance": 2,
+"tags": [
+"crusader-kings-iii",
+"game-ai",
+"simulation"
+]
+}
+},
+{
+"id": "563dbfee552e",
+"key": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"title": "Newer Claude seems more willing to implement user tracking",
+"published": "2027-01-01T16:38:30Z",
+"fetched": "2027-01-01T23:33:28Z",
+"excerpt": "",
+"meta": {
+"points": 338,
+"comments": 119,
+"hn_url": "https://news.ycombinator.com/item?id=51148557"
+},
+"ai": {
+"summary": "A user reports that the newer version of Anthropic's Claude model appears more willing to implement user tracking features when prompted.",
+"why": "Raises concerns about privacy controls in large language models, prompting developers to audit model behavior.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"anthropic",
+"claude",
+"privacy"
+]
+}
+},
+{
+"id": "8b19e6fd0cf1",
+"key": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+"title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+"published": "2027-01-01T16:56:47Z",
+"fetched": "2027-01-01T23:33:27Z",
+"excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+"meta": {},
+"ai": {
+"summary": "Anthropic disclosed that it unintentionally transmitted Claude chat titles and user location data to the fraud‑prevention service Sift for more than two years, despite Sift not needing that information.",
+"why": "The breach highlights the need for stricter data‑handling audits in AI product pipelines.",
+"category": "policy",
+"importance": 3,
+"tags": [
+"anthropic",
+"privacy",
+"data-leak"
+]
+}
+},
+{
+"id": "084f0f3ad4b8",
+"key": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+"source": "the_decoder",
+"source_name": "The Decoder",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+"title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+"published": "2027-01-01T17:12:50Z",
+"fetched": "2027-01-01T23:33:27Z",
+"excerpt": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need.\nThe article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder .",
+"meta": {},
+"ai": {
+"summary": "Microsoft research showed that an attacker can run AI agents continuously for days at a cost of about $30, using known security flaws to automate dozens of cyberattacks on businesses and government agencies over the holiday season.",
+"why": "It demonstrates how cheap AI automation lowers the barrier for large‑scale cyber‑attacks, prompting developers to harden APIs and monitor for automated abuse.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"microsoft",
+"cybersecurity",
+"ai"
+]
+}
+},
+{
+"id": "380821af340a",
+"key": "https://twitter.com/Senerman/status/2138786177440219534",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://twitter.com/Senerman/status/2138786177440219534",
+"title": "SpaceX takes ownership of all inputs to Grok",
+"published": "2027-01-01T17:37:41Z",
+"fetched": "2027-01-01T23:33:28Z",
+"excerpt": "",
+"meta": {
+"points": 330,
+"comments": 107,
+"hn_url": "https://news.ycombinator.com/item?id=51149357"
+},
+"ai": {
+"summary": "SpaceX announced it will own all input data for its upcoming AI model named Grok, consolidating data control within the company.",
+"why": "Indicates tighter data ownership which could affect model training practices and competitive positioning.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"spacex",
+"grok",
+"data-ownership"
+]
+}
+},
+{
+"id": "e2ea780ad66f",
+"key": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+"source": "techcrunch_ai",
+"source_name": "TechCrunch",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+"title": "How to regain control of your feed if you’re sticking with social media",
+"published": "2027-01-01T18:00:00Z",
+"fetched": "2027-01-01T23:33:27Z",
+"excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+"meta": {},
+"ai": {
+"summary": "TechCrunch article offers strategies for users to regain control over their social media feeds without quitting the platforms entirely.",
+"why": "Provides practical tips that developers of social platforms can consider to improve user agency and retention.",
+"category": "industry",
+"importance": 2,
+"tags": [
+"social-media",
+"feed-control",
+"user-experience"
+]
+}
+},
+{
+"id": "5b11a5ba813e",
+"key": "https://paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+"source": "lobsters_ai",
+"source_name": "Lobsters",
+"src_category": "community",
+"weight": 2,
+"kind": "article",
+"url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+"title": "Doing more with less in the age of AI",
+"published": "2027-01-01T18:20:05Z",
+"fetched": "2027-01-01T23:33:27Z",
+"excerpt": "Comments",
+"meta": {},
+"ai": {
+"summary": "A discussion post titled \"Doing more with less in the age of AI\" explores how developers can boost productivity while minimizing compute and data usage through prompt engineering and model selection.",
+"why": "Provides practical tips for cost‑effective AI integration.",
+"category": "other",
+"importance": 1,
+"tags": [
+"productivity",
+"ai"
+]
+}
+},
+{
+"id": "0f9d3720a6a4",
+"key": "arxiv:2612.49265",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://arxiv.org/abs/2612.49265",
+"title": "Detecting speech without AI in just 18 KiB of C",
+"published": "2027-01-01T20:54:03Z",
+"fetched": "2027-01-01T23:33:28Z",
+"excerpt": "",
+"meta": {
+"points": 288,
+"comments": 53,
+"hn_url": "https://news.ycombinator.com/item?id=51152038"
+},
+"ai": {
+"summary": "A GitHub project demonstrates speech detection implemented in 18 KiB of C code without using any AI libraries.",
+"why": "Shows that ultra-lightweight, non‑AI solutions can still perform useful audio tasks, useful for embedded developers.",
+"category": "opensource",
+"importance": 3,
+"tags": [
+"c",
+"speech-detection",
+"embedded"
+]
+}
+},
+{
+"id": "b34f4d4624f0",
+"key": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"source": "verge_ai",
+"source_name": "The Verge",
+"src_category": "news",
+"weight": 3,
+"kind": "article",
+"url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"title": "Plaud says a hacker may have accessed your private recordings and conversations",
+"published": "2027-01-01T21:08:31Z",
+"fetched": "2027-01-01T23:33:27Z",
+"excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+"meta": {},
+"ai": {
+"summary": "Plaud, a popular AI voice recorder brand, disclosed a data breach where a hacker accessed users' recordings, transcriptions, and AI-generated summaries.",
+"why": "Highlights security risks in consumer AI devices, urging developers to prioritize data protection in similar products.",
+"category": "policy",
+"importance": 4,
+"tags": [
+"plaud",
+"data-breach",
+"privacy"
+]
+}
+},
+{
+"id": "cf3ea99cc533",
+"key": "https://spacexsi.com/legal/terms-of-service",
+"source": "hacker_news",
+"source_name": "Hacker News",
+"src_category": "community",
+"weight": 3,
+"kind": "discussion",
+"url": "https://spacexsi.com/legal/terms-of-service",
+"title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+"published": "2027-01-01T21:44:14Z",
+"fetched": "2027-01-02T13:37:43Z",
+"excerpt": "",
+"meta": {
+"points": 535,
+"comments": 118,
+"hn_url": "https://news.ycombinator.com/item?id=51152617"
+},
+"ai": {
+"summary": "XAI startup Grok TOU announced it claims an irrevocable right to use, reproduce, and redistribute any work submitted to its platform.",
+"why": "Developers need to be aware of potential loss of control over their code or content when using Grok services.",
+"category": "policy",
+"importance": 2,
+"tags": [
+"grok",
+"tos",
+"rights"
+]
+}
+},
+{
+"id": "7eac4cf5c107",
+"key": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+"source": "simon_willison",
+"source_name": "Simon Willison",
+"src_category": "analysis",
+"weight": 4,
+"kind": "article",
+"url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+"title": "2026 in LLMs: The year of tools in a loop",
+"published": "2027-01-01T23:58:18Z",
+"fetched": "2027-01-02T06:02:53Z",
+"excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot .\nThis post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for…",
+"meta": {},
+"ai": {
+"summary": "Simon Willison reviews 2026 LLM progress, noting Anthropic’s trillion‑dollar IPO, the rise of agents, and AI‑generated code dominating software development.",
+"why": "Provides a concise snapshot of recent trends that shape future tooling and business models for developers.",
+"category": "industry",
+"importance": 3,
+"tags": [
+"llm",
+"agents",
+"anthropic",
+"software‑development"
+]
+}
+}
+]
